@@ -1,0 +1,113 @@
+{
+  "general-1-1": {
+    "text": "De los siguientes derechos reconocidos por la Constitución Española, ¿cuál NO está recogido en la Sección dedicada a los derechos fundamentales y las libertades públicas?",
+    "options": {
+      "a": "La circulación por el territorio nacional.",
+      "b": "El secreto de las comunicaciones.",
+      "c": "El derecho a la propiedad privada y a la herencia.",
+      "d": "La producción y creación literaria, artística, científica y técnica."
+    },
+    "correct": "c",
+    "note": "El documento de incidencias indica D, pero la pregunta en negativo y la Constitución señalan C. Se mantiene la respuesta C de la plantilla original; incidencia documental registrada."
+  },
+  "general-1-7": {
+    "text": "Los ciudadanos podrán recabar ante los tribunales ordinarios, por un procedimiento basado en los principios de preferencia y sumariedad, la tutela de las libertades y derechos reconocidos en:",
+    "options": {
+      "a": "Sección 2.ª, Capítulo I, Título I.",
+      "b": "Sección 1.ª, Capítulo II, Título I.",
+      "c": "Sección 2.ª, Capítulo I, Título II.",
+      "d": "Sección 2.ª, Capítulo II, Título I."
+    }
+  },
+  "general-1-19": {
+    "text": "De los siguientes derechos reconocidos por la Constitución Española, ¿cuál NO está recogido en la Sección dedicada a los derechos fundamentales y las libertades públicas?",
+    "options": {
+      "a": "La circulación por el territorio nacional.",
+      "b": "El secreto de las comunicaciones.",
+      "c": "El derecho a la propiedad privada y a la herencia.",
+      "d": "La producción y creación literaria, artística, científica y técnica."
+    }
+  },
+  "general-2-4": {
+    "options": {
+      "a": "A los municipios cuya población supere los 200.000 habitantes.",
+      "b": "A los municipios cuya población supere los 75.000 habitantes, que presenten circunstancias económicas, sociales, históricas o culturales especiales.",
+      "c": "A los municipios cuya población sea igual o superior a 300.000 habitantes.",
+      "d": "Las respuestas a) y b) son correctas."
+    }
+  },
+  "general-3-3": {
+    "options": {
+      "a": "La Ley Orgánica 3/1983, de 25 de febrero.",
+      "b": "La Ley Orgánica 2/1983, de 24 de febrero.",
+      "c": "La Ley Orgánica 3/1982, de 25 de febrero.",
+      "d": "La Ley Orgánica 2/1982, de 24 de febrero."
+    }
+  },
+  "especifico-14-20": {
+    "options": {
+      "a": "El Anexo I.",
+      "b": "El Anexo II.",
+      "c": "El Anexo V.",
+      "d": "El Anexo VI."
+    }
+  },
+  "especifico-15-6": {
+    "options": {
+      "a": "0,13.",
+      "b": "0,23.",
+      "c": "0,25.",
+      "d": "0,45."
+    }
+  },
+  "especifico-16-11": {
+    "text": "¿Exige el Anexo III que la entidad titular del SAD cuente con un reglamento de convivencia, como sí exigen los Anexos I y II?",
+    "options": {
+      "a": "Sí, en idénticos términos.",
+      "b": "No, el Anexo III no contempla esa exigencia.",
+      "c": "Solo si el servicio supera las 1.000 horas mensuales.",
+      "d": "Solo para personas con Grado III de dependencia."
+    }
+  },
+  "especifico-16-16": {
+    "options": {
+      "a": "Sí, en los mismos términos que a residencias y centros de día.",
+      "b": "No; esa disposición se circunscribe literalmente a los Anexos I y II.",
+      "c": "Solo si la entidad lo solicita expresamente.",
+      "d": "Solo para servicios de titularidad pública."
+    }
+  },
+  "especifico-17-18": {
+    "text": "¿Es aplicable a la teleasistencia la excepción por imposibilidad manifiesta de la disposición adicional segunda de la Orden 2680/2024?",
+    "options": {
+      "a": "Sí, en los mismos términos que a residencias y centros de día.",
+      "b": "No; esa disposición se circunscribe literalmente a los Anexos I y II.",
+      "c": "Solo si la entidad presta también el SAD.",
+      "d": "Solo para servicios de titularidad pública."
+    }
+  },
+  "especifico-23-9": {
+    "options": {
+      "a": "Capítulo V.",
+      "b": "Capítulo VI.",
+      "c": "Capítulo VII.",
+      "d": "Capítulo VIII."
+    }
+  },
+  "especifico-24-12": {
+    "options": {
+      "a": "Una persona de 40 años con dependencia reconocida que acude a un centro de día de la red pública.",
+      "b": "Una persona de 50 años en espera de incorporación a un centro de atención diurna.",
+      "c": "Una persona de 35 años atendida de forma permanente en una residencia.",
+      "d": "Una persona de 25 años con discapacidad intelectual y graves trastornos de conducta atendida en un centro de día."
+    }
+  },
+  "especifico-27-12": {
+    "options": {
+      "a": "Servicio de Orientación Jurídica.",
+      "b": "CEPI.",
+      "c": "Aulas de enlace.",
+      "d": "Ninguna de las anteriores es correcta."
+    }
+  }
+}

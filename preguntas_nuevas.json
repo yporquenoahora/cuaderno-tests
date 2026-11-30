@@ -1,0 +1,2810 @@
+[
+  {
+    "id": "ts-2021-1",
+    "kind": "especifico",
+    "theme": "TS 2021",
+    "number": 1,
+    "text": "Las normas relativas a los derechos fundamentales y a las libertades que la Constitución reconoce se interpretarán de conformidad con:",
+    "options": {
+      "a": "La Declaración Universal de Derechos Humanos",
+      "b": "Los Tratados Internacionales sobre las mismas materias ratificadas por España",
+      "c": "Los acuerdos internacionales sobre las mismas materias ratificadas por España",
+      "d": "Todas las anteriores"
+    },
+    "correct": "d",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2021"
+  },
+  {
+    "id": "ts-2021-2",
+    "kind": "especifico",
+    "theme": "TS 2021",
+    "number": 2,
+    "text": "Son elementos del Municipio, según el artículo 1 de la Ley 7/1985 de 2 de Abril Reguladora de las Bases del Régimen Local (LRBRL):",
+    "options": {
+      "a": "Territorio , Población y Organización",
+      "b": "Alcalde, Junta de Gobierno y Participación",
+      "c": "Corporaciones, Consejos y Población",
+      "d": "Territorio, Población y Consejos"
+    },
+    "correct": null,
+    "issue": true,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2021",
+    "note": "Pregunta anulada por el tribunal"
+  },
+  {
+    "id": "ts-2021-3",
+    "kind": "especifico",
+    "theme": "TS 2021",
+    "number": 3,
+    "text": "Según el artículo 8 del Estatuto de Autonomía de la Comunidad de Madrid, los poderes de la Comunidad de Madrid, se ejercen a través de sus instituciones de autogobierno, que son:",
+    "options": {
+      "a": "La Asamblea y el Presidente de la Comunidad.",
+      "b": "La Asamblea, el Gobierno y el Presidente de la Comunidad",
+      "c": "La Asamblea, el Consejo de Gobierno y el Presidente de la Comunidad",
+      "d": "La Asamblea y el Consejo de Gobierno"
+    },
+    "correct": "b",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2021"
+  },
+  {
+    "id": "ts-2021-4",
+    "kind": "especifico",
+    "theme": "TS 2021",
+    "number": 4,
+    "text": "El Estatuto de Autonomía de la Comunidad de Madrid cuenta con:",
+    "options": {
+      "a": "8 Títulos y 1 preámbulo",
+      "b": "7 Títulos.",
+      "c": "6 Títulos y 1 Título preliminar.",
+      "d": "6 Títulos."
+    },
+    "correct": "c",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2021"
+  },
+  {
+    "id": "ts-2021-5",
+    "kind": "especifico",
+    "theme": "TS 2021",
+    "number": 5,
+    "text": "La función legislativaes desplegada por la Asamblea de Madrid mediante los procedimientos ordinarios y especiales, estando los primeros recogidos en:",
+    "options": {
+      "a": "Artículos 110 a 134 del Reglamento de la Asamblea",
+      "b": "Artículos 125 a 143 del Reglamento de la Asamblea",
+      "c": "Artículos130 a 155 del Reglamento de la Asamblea",
+      "d": "Artículos 140 a 154 del Reglamento de la Asamblea"
+    },
+    "correct": "d",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2021"
+  },
+  {
+    "id": "ts-2021-6",
+    "kind": "especifico",
+    "theme": "TS 2021",
+    "number": 6,
+    "text": "La Agencia de la Comunidad de Madrid para la Reeducación y Reinserción del Menor Infractor es un",
+    "options": {
+      "a": "Organismo autónomo de carácter administrativo",
+      "b": "Entidad de derecho público",
+      "c": "Órgano de gestión sin personalidad jurídica",
+      "d": "Empresa pública con forma de entidad de derecho público"
+    },
+    "correct": "a",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2021"
+  },
+  {
+    "id": "ts-2021-7",
+    "kind": "especifico",
+    "theme": "TS 2021",
+    "number": 7,
+    "text": "La instituciónque tiene como función velar por los intereses generales de la Unión Europea proponiendo y comprobando que se cumpla la legislación y aplicando las políticas y el presupuesto de la UEes",
+    "options": {
+      "a": "El Parlamento Europeo",
+      "b": "El Consejo Europeo",
+      "c": "La Comisión Europea",
+      "d": "El Comité Europeo de las Regiones"
+    },
+    "correct": "c",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2021"
+  },
+  {
+    "id": "ts-2021-8",
+    "kind": "especifico",
+    "theme": "TS 2021",
+    "number": 8,
+    "text": "¿Qué artículo de la Constitución Española garantiza el principio de legalidad, la jerarquía normativa y la publicidad de las normas?",
+    "options": {
+      "a": "Artículo 9.3",
+      "b": "Artículo 24.1",
+      "c": "Artículo53.2",
+      "d": "Artículo 81.1"
+    },
+    "correct": "a",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2021"
+  },
+  {
+    "id": "ts-2021-9",
+    "kind": "especifico",
+    "theme": "TS 2021",
+    "number": 9,
+    "text": "Según lo dispuesto en la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, la falta o insuficiente acreditación de la representación no impedirá que se tenga por realizado el acto de que se trate, siempre que se subsane el defecto dentro del plazo de:",
+    "options": {
+      "a": "5 días o un plazo superior en caso de que las circunstancias del caso así lo requieran.",
+      "b": "15 días como máximo.",
+      "c": "10 días o un plazo superior en caso de que las circunstancias del caso así lo requieran.",
+      "d": "15 días o un plazo superior en caso de que las circunstancias del caso así lo requieran."
+    },
+    "correct": "c",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2021"
+  },
+  {
+    "id": "ts-2021-10",
+    "kind": "especifico",
+    "theme": "TS 2021",
+    "number": 10,
+    "text": "En el portal de transparencia de la Comunidad de Madrid se publican:",
+    "options": {
+      "a": "La agenda del Gobierno.",
+      "b": "Información relativa a empleo público, con la Oferta Pública de Empleo y los procesos selectivos en curso.",
+      "c": "Convenios y encomiendas de gestión.",
+      "d": "Todas las anteriores son correctas"
+    },
+    "correct": "d",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2021"
+  },
+  {
+    "id": "ts-2021-11",
+    "kind": "especifico",
+    "theme": "TS 2021",
+    "number": 11,
+    "text": "De acuerdo con el artículo 80.1 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, los informes serán:",
+    "options": {
+      "a": "Preceptivos y no vinculantes, salvo disposición expresa en contrario",
+      "b": "Facultativos y no vinculantes, salvo disposición expresa en contrario",
+      "c": "Facultativos y vinculantes, salvo disposición expresa en contrario",
+      "d": "Preceptivos y no vinculantes en todo caso."
+    },
+    "correct": "b",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2021"
+  },
+  {
+    "id": "ts-2021-12",
+    "kind": "especifico",
+    "theme": "TS 2021",
+    "number": 12,
+    "text": "Los contratos del sector público se encuentran delimitados en tipos contractuales según la siguiente calificación:",
+    "options": {
+      "a": "De obras y servicios",
+      "b": "De obras, servicios y suministros",
+      "c": "De obras, concesión de obras, concesión de servicios, suministros y servicios",
+      "d": "De obras, servicios y concesión de suministros"
+    },
+    "correct": "c",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2021"
+  },
+  {
+    "id": "ts-2021-13",
+    "kind": "especifico",
+    "theme": "TS 2021",
+    "number": 13,
+    "text": "La Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y Garantía de los Derechos Digitales establece medidas de seguridad en el ámbito del sector público y detalla en la disposición adicional primera; En los casos en los que un tercero preste un servicio en régimen de concesión, encomienda de gestión o contrato, las medidas de seguridad:",
+    "options": {
+      "a": "Serán detalladas en la concesión, encomienda o contrato.",
+      "b": "Se corresponderán con las de la Administración pública de origen, y se ajustarán al Esquema Nacional de Seguridad.",
+      "c": "Se corresponderán con las de la Administración pública de origen.",
+      "d": "Se ajustarán al Esquema Nacional de Seguridad."
+    },
+    "correct": "b",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2021"
+  },
+  {
+    "id": "ts-2021-14",
+    "kind": "especifico",
+    "theme": "TS 2021",
+    "number": 14,
+    "text": "Las Administraciones Públicas velarán por el cumplimiento de los requisitos previstos en la legislación que resulte aplicable, para lo cual podrán, en el ámbito de sus respectivas competencias y con los límites establecidos en la legislación de protección de datos de carácter personal:",
+    "options": {
+      "a": "Comprobar los hechos, actos, elementos, actividades, estimaciones y demás circunstancias que fueran necesarias",
+      "b": "Comprobar y verificar los hechos, actos, elementos, actividades, estimaciones y demás circunstancias que fueran necesarias",
+      "c": "Comprobar, verificar e investigar los hechos, actos, elementos, actividades, estimaciones y demás circunstancias que fueran necesarias",
+      "d": "Comprobar, verificar, investigar e inspeccionar los hechos, actos, elementos, actividades, estimaciones y demás circunstancias que fueran necesarias"
+    },
+    "correct": "d",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2021"
+  },
+  {
+    "id": "ts-2021-15",
+    "kind": "especifico",
+    "theme": "TS 2021",
+    "number": 15,
+    "text": "Podrá interponerse recurso contencioso-administrativo:",
+    "options": {
+      "a": "Cuando esté resuelto expresamente o se haya producido desestimación presunta del recurso de reposición interpuesto",
+      "b": "Cuando se haya presentado recurso de reposición, aunque este no esté resuelto",
+      "c": "Antes de iniciar el recurso de reposición",
+      "d": "En ningún caso de los anteriores"
+    },
+    "correct": "a",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2021"
+  },
+  {
+    "id": "ts-2021-16",
+    "kind": "especifico",
+    "theme": "TS 2021",
+    "number": 16,
+    "text": "Cuál es la Ley Reguladora de la Hacienda de la Comunidad de Madrid",
+    "options": {
+      "a": "1/1990, de 8 de noviembre",
+      "b": "9/1990, de 8 de noviembre",
+      "c": "10/1990, de 8 de noviembre",
+      "d": "19/1991, de 8 de noviembre"
+    },
+    "correct": "b",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2021"
+  },
+  {
+    "id": "ts-2021-17",
+    "kind": "especifico",
+    "theme": "TS 2021",
+    "number": 17,
+    "text": "El tratamiento de los datos personales de un menor de edad únicamente podrá fundarse en su consentimiento cuando sea",
+    "options": {
+      "a": "Mayor de 12 años",
+      "b": "Mayor de 14 años",
+      "c": "Mayor de 16 años",
+      "d": "18 años o más"
+    },
+    "correct": "b",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2021"
+  },
+  {
+    "id": "ts-2021-18",
+    "kind": "especifico",
+    "theme": "TS 2021",
+    "number": 18,
+    "text": "Los Organismos Autónomos de la Comunidad se clasifican, en la Ley Reguladora de la Hacienda de la Comunidad de Madrid, en la forma siguiente:",
+    "options": {
+      "a": "Organismos Autónomos administrativos",
+      "b": "Organismos Autónomos financieros",
+      "c": "Organismos Autónomos administrativos y mercantiles",
+      "d": "Organismos Autónomos financieros y mercantiles"
+    },
+    "correct": "c",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2021"
+  },
+  {
+    "id": "ts-2021-19",
+    "kind": "especifico",
+    "theme": "TS 2021",
+    "number": 19,
+    "text": "En el principio de igualdad y la tutela contra la discriminación, recogida en la LO 3/2007, de 22 de marzo, se considera acoso sexual:",
+    "options": {
+      "a": "cualquier comportamiento realizado en función del sexo de una persona, con el propósito o el efecto de atentar contra su dignidad y de crear un entorno intimidatorio, degradante u ofensivo",
+      "b": "cualquier comportamiento, verbal o físico, de naturaleza sexual que tenga el propósito o produzca el efecto de atentar contra la dignidad de una persona, en particular cuando se crea un entorno intimidatorio, degradante u ofensivo.",
+      "c": "cualquier comportamiento realizado en función del sexo de una persona",
+      "d": "cualquier comportamiento, verbal o físico, de naturaleza sexual"
+    },
+    "correct": "b",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2021"
+  },
+  {
+    "id": "ts-2021-20",
+    "kind": "especifico",
+    "theme": "TS 2021",
+    "number": 20,
+    "text": "Los Derechos de las mujeres víctimas de violencia de géneroen la LO 1/2004, de 20 de diciembre, están recogidos en:",
+    "options": {
+      "a": "Título I",
+      "b": "Título II",
+      "c": "Título III",
+      "d": "Título IV"
+    },
+    "correct": "b",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2021"
+  },
+  {
+    "id": "ts-2021-21",
+    "kind": "especifico",
+    "theme": "TS 2021",
+    "number": 21,
+    "text": "Según el artículo 250 del Código Civil las medidas de apoyo para el ejercicio de la capacidad jurídica de las personas que lo precisen son:",
+    "options": {
+      "a": "Tutela, defensor Judicial.",
+      "b": "Las de naturaleza voluntaria, la guarda de hecho, la curatela y el defensor judicial.",
+      "c": "Curatela representativa.",
+      "d": "Ninguna es correcta."
+    },
+    "correct": "b",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2021"
+  },
+  {
+    "id": "ts-2021-22",
+    "kind": "especifico",
+    "theme": "TS 2021",
+    "number": 22,
+    "text": "Qué ley permitió el matrimonio entre personas del mismo sexo",
+    "options": {
+      "a": "La ley 13/ 2005 de 1 de julio.",
+      "b": "La ley 18/2004 de 28 de junio",
+      "c": "La ley 3/2007 de 15 de marzo",
+      "d": "La ley 8/2005 de 26 de mayo."
+    },
+    "correct": "a",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2021"
+  },
+  {
+    "id": "ts-2021-23",
+    "kind": "especifico",
+    "theme": "TS 2021",
+    "number": 23,
+    "text": "El Servicio de Emergencia Social cuenta con una plantilla de",
+    "options": {
+      "a": "Trabajadores Sociales, Psicólogos y auxiliares administrativos.",
+      "b": "Trabajadores Sociales, Educadores Sociales y Psicólogos.",
+      "c": "Trabajadores Sociales y Auxiliares Administrativos.",
+      "d": "Trabajadores Sociales y Voluntarios."
+    },
+    "correct": "c",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2021"
+  },
+  {
+    "id": "ts-2021-24",
+    "kind": "especifico",
+    "theme": "TS 2021",
+    "number": 24,
+    "text": "El canal de acceso a los diferentes centros y servicios de la red pública de atención social a personas con enfermedad mental es:",
+    "options": {
+      "a": "Por derivación desde los Servicios de Salud Mentaly los Servicios sociales de referencia que atienden a la persona con enfermedad mental.",
+      "b": "Por la valoración de Dependencia.",
+      "c": "Por derivación desde los Servicios de Salud Mental de referenciaque atienden a la persona con enfermedad mental.",
+      "d": "Por derivación desde las Unidades de Salud Mentalhospitalarias de referencia que atienden a la persona con enfermedad mental."
+    },
+    "correct": "c",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2021"
+  },
+  {
+    "id": "ts-2021-25",
+    "kind": "especifico",
+    "theme": "TS 2021",
+    "number": 25,
+    "text": "Los servicios sociales en la Comunidad de Madrid se regirán, entre otros, por los siguientes principios según la Ley 11/2003, de 27 de marzo, de Servicios Sociales de la Comunidad de Madrid:",
+    "options": {
+      "a": "Concurrencia de las diferentes Administraciones.",
+      "b": "Prevención y rehabilitación",
+      "c": "Calidad, sostenibilidad y accesibilidad de los servicios",
+      "d": "Proximidad."
+    },
+    "correct": "d",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2021"
+  },
+  {
+    "id": "ts-2021-26",
+    "kind": "especifico",
+    "theme": "TS 2021",
+    "number": 26,
+    "text": "Entre las atribuciones de la Dirección General de Integración Social no se encuentra",
+    "options": {
+      "a": "El fomento de programas de interés general para atender fines de interés social, con cargo al 0,7% del rendimiento del Impuesto sobre la Renta de las Personas Físicas.",
+      "b": "El fomento del voluntariado social, cultural, deportivo y de cualquier otra índole.",
+      "c": "La planificación estratégica en materia de cooperación para el desarrollo en colaboración con los países destinatarios de esta ayuda.",
+      "d": "La tramitación y resolución de los diferentes procedimientos administrativos en materia de renta mínima de inserción"
+    },
+    "correct": "a",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2021"
+  },
+  {
+    "id": "ts-2021-27",
+    "kind": "especifico",
+    "theme": "TS 2021",
+    "number": 27,
+    "text": "Según lo dispuesto en la Ley 39/2006, de 14 de diciembre, no se considera prestación de análoga naturaleza",
+    "options": {
+      "a": "El complemento de la asignación económica por hijo a cargo mayor de 18 años con grado de discapacidad igual o superior al 75%.",
+      "b": "El subsidio de ayuda a tercera persona de la Ley 13/1982, de 7 de abril, de Integración Social de los Minusválidos (LISMI)",
+      "c": "El subsidio de garantía de ingresos mínimos de la Ley 13/1982, de 7 de abril, de Integración Social de los Minusválidos (LISMI)",
+      "d": "El complemento de gran invalidez, regulado en el artículo 139.4 de la Ley General de la Seguridad Social."
+    },
+    "correct": "c",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2021"
+  },
+  {
+    "id": "ts-2021-28",
+    "kind": "especifico",
+    "theme": "TS 2021",
+    "number": 28,
+    "text": "El Programa Individual de Atención a personas en situación de dependencia podrá ser revisado por el órgano competente en materia de dependencia",
+    "options": {
+      "a": "De oficio, cuando se disponga de un recurso más adecuado para el beneficiario, a partir de seis meses tras la aprobacióndel Programa Individual de Atención.",
+      "b": "A instancia del interesado, y a través de los servicios sociales municipales de atención primaria, a partir de seis meses tras la aprobación del Programa Individual de Atención.",
+      "c": "De oficio, por traslado de residencia a la Comunidad de Madrid desde otra Comunidad Autónoma, siendo el plazo máximo para resolver 90 días.",
+      "d": "De oficio, cuando se produzca una revisión del grado de dependencia reconocido que implique una variación del mismo."
+    },
+    "correct": "d",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2021"
+  },
+  {
+    "id": "ts-2021-29",
+    "kind": "especifico",
+    "theme": "TS 2021",
+    "number": 29,
+    "text": "¿Cómo se definen las técnicas de trabajo en equipo?",
+    "options": {
+      "a": "Instrumentos que aplicados al trabajo de grupo sirven para desarrollar su eficacia y hacer realidad sus potencialidades.",
+      "b": "Conjunto de medios y procedimientos que aplicados a una situación de grupo sirven para lograr un doble objetivo: productividad y gratificación grupal.",
+      "c": "Estrategias o instrumentos que se aplican a un colectivo laboral. Su propósito es la creación de un ambiente de trabajo más propio para mejorar las habilidades de cada persona. Estas sirven para la organización y prospección de metas en la calidad de trabajo",
+      "d": "Todas las opciones son correctas"
+    },
+    "correct": "d",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2021"
+  },
+  {
+    "id": "ts-2021-30",
+    "kind": "especifico",
+    "theme": "TS 2021",
+    "number": 30,
+    "text": "¿En qué decreto se establece la estructura orgánica de la Consejería de Sanidad?",
+    "options": {
+      "a": "Decreto 108/2018 del 26 de noviembre",
+      "b": "Decreto 107/2019 del 26 de noviembre",
+      "c": "Decreto 107/2018 del 26 de noviembre",
+      "d": "Decreto 307/2019 del 26 de noviembre"
+    },
+    "correct": "d",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2021"
+  },
+  {
+    "id": "ts-2021-31",
+    "kind": "especifico",
+    "theme": "TS 2021",
+    "number": 31,
+    "text": "Corresponde al consejo de Gobierno de la Comunidad de Madrid la siguiente competencia:",
+    "options": {
+      "a": "El nombramiento y cese del director del Servicio Madrileño de Salud",
+      "b": "La aprobación del Plan de Salud",
+      "c": "La aprobación del Plan de Servicios propuesto por el Servicio Madrileño de Salud",
+      "d": "El ejercicio de la Autoridad Sanitaria"
+    },
+    "correct": "a",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2021"
+  },
+  {
+    "id": "ts-2021-32",
+    "kind": "especifico",
+    "theme": "TS 2021",
+    "number": 32,
+    "text": "Señala la opción que no forma parte de la definición de las Cartas de Servicios recogida en el Decreto 27/1997:",
+    "options": {
+      "a": "Son instrumentos idóneos para actualizar el ejercicio de los derechos de los ciudadanos al proporcionarles una influencia más directa sobre los propios servicios públicos.",
+      "b": "Fomentan la mejora continua de su calidad y hacen explícita la responsabilización de los gestores públicos ante los ciudadanos,",
+      "c": "Transforman a los ciudadanos en verdaderos clientes de la Administración.",
+      "d": "Orientan a los ciudadanos sobre cómo exigir a la Administración que cumpla sus compromisos adquiridos con respecto a la prestación del servicio."
+    },
+    "correct": "d",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2021"
+  },
+  {
+    "id": "ts-2021-33",
+    "kind": "especifico",
+    "theme": "TS 2021",
+    "number": 33,
+    "text": "¿Quién puede acoger a un menor en la Comunidad de Madrid?:",
+    "options": {
+      "a": "Aquella pareja o persona mayor de 25 años y residente en la Comunidad de Madrid valorada como óptima en un estudio socio-familiar.",
+      "b": "Aquella pareja o persona mayor de 22 años y residente en la Comunidad de Madrid valorada como óptima en un estudio socio-familiar.",
+      "c": "Aquella pareja o persona mayor de 25 años y residente en España.",
+      "d": "Aquella pareja o persona mayor de 25 años y residente en la Comunidad de Madrid."
+    },
+    "correct": "a",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2021"
+  },
+  {
+    "id": "ts-2021-34",
+    "kind": "especifico",
+    "theme": "TS 2021",
+    "number": 34,
+    "text": "Junto a la personalidad, ¿qué factores determinan el estado psicológico de la persona mayor, importante de tener en cuenta?:",
+    "options": {
+      "a": "El estado de salud general y la ausencia de psicopatologías asociadas",
+      "b": "El nivel cultural",
+      "c": "Las relaciones sociales",
+      "d": "Todas las anteriores son correctas"
+    },
+    "correct": "d",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2021"
+  },
+  {
+    "id": "ts-2021-35",
+    "kind": "especifico",
+    "theme": "TS 2021",
+    "number": 35,
+    "text": "El instrumento específico del trabajo social que comprende una evaluación- diagnóstico de la situación y personas con quien actuar, una determinación de objetivos operativos, actividades y tareas, utilización de recursos, temporalización y criterios de evaluación se denomina:",
+    "options": {
+      "a": "Informe social",
+      "b": "Proyecto de intervención social/diseño de intervención social",
+      "c": "Diagnostico social",
+      "d": "Historia social"
+    },
+    "correct": "b",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2021"
+  },
+  {
+    "id": "ts-2021-36",
+    "kind": "especifico",
+    "theme": "TS 2021",
+    "number": 36,
+    "text": "¿Cuál es el texto normativo precursor de los Consejos de Atención a la infancia y la Adolescencia de la Comunidad de Madrid?",
+    "options": {
+      "a": "Ley 18/1999 de 28 de abril, reguladora de los Consejos de Atención a la Infancia y Adolescencia de la Comunidad de Madrid",
+      "b": "El Decreto 64/2001 de 10 de mayo, del Consejo de Gobierno por el que se aprueba el reglamento del Consejo de Atención a la Infancia y la Adolescencia de la Comunidad de Madrid",
+      "c": "El Decreto 179/2003 de 24 de julio, por el que se aprueba el Reglamento de los Consejos Locales de Atención a la Infancia y Adolescencia de la Comunidad de Madrid",
+      "d": "La Ley 6/1995 de 28 de marzo, de Garantías de los derechos de la Infancia y la Adolescencia de la Comunidad de Madrid"
+    },
+    "correct": "d",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2021"
+  },
+  {
+    "id": "ts-2021-37",
+    "kind": "especifico",
+    "theme": "TS 2021",
+    "number": 37,
+    "text": "Cual de estas no es una medida susceptible de ser impuesta por los jueces de menores",
+    "options": {
+      "a": "Inhabilitación absoluta",
+      "b": "Internamiento en régimen semicerrado, abierto y cerrado",
+      "c": "Convivencia con otras personas, familias o grupos educativos",
+      "d": "Tratamiento ambulatorio"
+    },
+    "correct": "b",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2021"
+  },
+  {
+    "id": "ts-2021-38",
+    "kind": "especifico",
+    "theme": "TS 2021",
+    "number": 38,
+    "text": "La Comunidad de Madrid asume la competencia “Protección y Tutela de menores y desarrollo de políticas de promoción integral de la juventud según mandato de:",
+    "options": {
+      "a": "De su Estatuto de Autonomía",
+      "b": "De la Ley de Servicios Sociales de la Comunidad de Madrid",
+      "c": "De la Ley de Juventud de la Comunidad de Madrid",
+      "d": "De ninguna de las anteriores"
+    },
+    "correct": "a",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2021"
+  },
+  {
+    "id": "ts-2021-39",
+    "kind": "especifico",
+    "theme": "TS 2021",
+    "number": 39,
+    "text": "Señale la respuesta verdadera",
+    "options": {
+      "a": "La tutela es una medida de protección del menor, en la que la Comisión de Tutela del Menor declara la situación de desamparo y suspende definitivamente la patria potestad de los padres o tutores asumiendo la entidad pública el ejercicio de la misma",
+      "b": "El ejercicio de la tutela se realiza exclusivamente en los Centros de Protección de Menores de la Comunidad de Madrid",
+      "c": "En la tutela, son los padres y/o tutores los que solicitan esta medida por existir circunstancias graves y temporales que les impiden ejercerla a ellos mismo",
+      "d": "Ninguna es correcta"
+    },
+    "correct": "d",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2021"
+  },
+  {
+    "id": "ts-2021-40",
+    "kind": "especifico",
+    "theme": "TS 2021",
+    "number": 40,
+    "text": "Señale la respuesta correcta en el ámbito del menore infractor:",
+    "options": {
+      "a": "La conciliación tiene por objeto que la víctima reciba una satisfacción psicológica a cargo del menor infractor",
+      "b": "La reparación del daño causado y la conciliación con la víctima tiene en común que el ofensor menor y el perjudicado por la infracción, llegan a un acuerdo",
+      "c": "Tanto en la reparación del daño causado como en la conciliación, el acuerdo se alcanza cuando el menor ejecuta el compromiso contraído con la víctima",
+      "d": "La respuesta a y la b son verdaderas"
+    },
+    "correct": "c",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2021"
+  },
+  {
+    "id": "ts-2021-41",
+    "kind": "especifico",
+    "theme": "TS 2021",
+    "number": 41,
+    "text": "Que la Administración Autonómica asumirá la tutela por ministerio de la Ley de Menores en situación de desamparo y la guarda temporal de menores a petición de sus padres o tutores se indica en:",
+    "options": {
+      "a": "L.O. 1/1996 de 15 de enero",
+      "b": "L.O. 5/2000 de 12 de enero",
+      "c": "Ley 6/1995 de 28 de marzo",
+      "d": "Ninguna de las anteriores"
+    },
+    "correct": "c",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2021"
+  },
+  {
+    "id": "ts-2021-42",
+    "kind": "especifico",
+    "theme": "TS 2021",
+    "number": 42,
+    "text": "Señala la respuesta CORRECTA:",
+    "options": {
+      "a": "El CIASI presta servicio exclusivamente a los niños y niñas que han estado involucrados en situaciones de abuso sexual",
+      "b": "El CIASI ofrece asistencia psicológica, social y jurídica",
+      "c": "El CIASI ofrece asistencia psicológica y social",
+      "d": "El CIASI sólo presta servicio a niños y niñas que han sido maltratados"
+    },
+    "correct": "b",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2021"
+  },
+  {
+    "id": "ts-2021-43",
+    "kind": "especifico",
+    "theme": "TS 2021",
+    "number": 43,
+    "text": "El seguimiento ante los Servicios Sociales Municipales del trabajo con los menores infractores y sus familias es una función de:",
+    "options": {
+      "a": "El equipo psicoeducativo del juzgado correspondiente",
+      "b": "De la A.R.R.M.I.",
+      "c": "Coordinador del P.A.F.",
+      "d": "Del programa de familia de los Servicios Sociales donde resida el menor"
+    },
+    "correct": "b",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2021"
+  },
+  {
+    "id": "ts-2021-44",
+    "kind": "especifico",
+    "theme": "TS 2021",
+    "number": 44,
+    "text": "Con respecto a los Puntos de Encuentro Familiares, indica la afirmación correcta:",
+    "options": {
+      "a": "Todos los miembros de la unidad familiar pueden beneficiarse de los Puntos de Encuentro Familiares. El acceso es con cita previa.",
+      "b": "En principio se atiende solo a la persona derivada por los Servicios Sociales o por resolución judicial, sin perjuicio de ampliar la intervención al resto de miembros de la familia en función del avance de la intervención.",
+      "c": "Todos los miembros de la unidad familiar pueden beneficiarse de los Puntos de Encuentro Familiares. Se accede por resolución judicial y excepcionalmente, con carácter de urgenciaa través de los Servicios Sociales.",
+      "d": "Todas son correctas."
+    },
+    "correct": "a",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2021"
+  },
+  {
+    "id": "ts-2021-45",
+    "kind": "especifico",
+    "theme": "TS 2021",
+    "number": 45,
+    "text": "El programa operativo FEDER de la Comunidad de Madrid 2014-2020 es:",
+    "options": {
+      "a": "El documento estratégico que define la planificación de la Comunidad de Madrid para la consecución de los objetivos de la Estrategia Europea 2020 a través del Fondo Europeo de Desarrollo Regional .",
+      "b": "El documento estratégico que define la planificación de la Comunidad de Madrid para la consecución de objetivos definidos por el Consejo de Gobierno de la Comunidad de Madrid orientados a promocionar el Desarrollo Regional y a través de los fondos proporcionados por el Fondo Social Europeo 2014- 2020.",
+      "c": "El documento estratégico que define la planificación de la Comunidad de Madrid para la consecución de objetivos propuestos por la Consejería de Políticas Sociales, Familias, Igualdad y Natalidad orientados a promocionar el Desarrollo Regional y a través de la fondos proporcionados por el Fondo Social Europeo 2014- 2020.",
+      "d": "El documento estratégico que define la planificación de la Comunidadde Madrid para la consecución de objetivos definidos por el Consejo de Gobierno de la Comunidad de Madrid para la consecución de los objetivos de la Estrategia Europea 2020 a través del Fondo Europeo de Desarrollo Regional ."
+    },
+    "correct": "a",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2021"
+  },
+  {
+    "id": "ts-2021-46",
+    "kind": "especifico",
+    "theme": "TS 2021",
+    "number": 46,
+    "text": "En relación al fondo Social Europeo, indica el año en el que fue establecido:",
+    "options": {
+      "a": "1956",
+      "b": "1957",
+      "c": "1958",
+      "d": "1959"
+    },
+    "correct": "b",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2021"
+  },
+  {
+    "id": "ts-2021-47",
+    "kind": "especifico",
+    "theme": "TS 2021",
+    "number": 47,
+    "text": "La actual Estrategia de Inclusión Social de la Comunidad de Madrid, tiene:",
+    "options": {
+      "a": "Duración 2016-2021, 6 ejes y 14 objetivos.",
+      "b": "Duración 2016-2021, 4 ejes y 28 objetivos",
+      "c": "Duración 2014-2020, 6 ejes y 14 objetivos",
+      "d": "Duración 2014-2020, 4 ejes y 28 objetivos"
+    },
+    "correct": "b",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2021"
+  },
+  {
+    "id": "ts-2021-48",
+    "kind": "especifico",
+    "theme": "TS 2021",
+    "number": 48,
+    "text": "Señala la afirmación correcta referida a la Ley 15/2001, de 27 de diciembre, de Renta Mínima Inserción de la Comunidad de Madrid:",
+    "options": {
+      "a": "La suspensión o extinción de la prestación no conlleva el mismo efecto respecto a las medidas previstas en el Título III de esta Ley (Medidas de Inserción).",
+      "b": "La tramitación administrativa de la prestación económica de renta mínima de inserción,en sus fases de iniciación e instrucción del procedimiento, compete a los Ayuntamientos.",
+      "c": "En el caso del Programa Individual de Inserción, el centro municipal de Servicios Sociales deberá informar a la Consejería competente por periodos semestrales.",
+      "d": "Todas las respuestas son ciertas."
+    },
+    "correct": "d",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2021"
+  },
+  {
+    "id": "ts-2021-49",
+    "kind": "especifico",
+    "theme": "TS 2021",
+    "number": 49,
+    "text": "Según Acuerdo19 de septiembre de 2017, de Consejo de Gobierno que regula la concesión de ayudas individuales para el pago de la factura y suministro eléctrico y /o de gas, señale la respuesta incorrecta referida a los requisitos que deberán cumplir los solicitantes:",
+    "options": {
+      "a": "Estar destinada la vivienda a domicilio habitual y permanente del solicitante y de los miembros de la unidad de convivencia.",
+      "b": "Empadronamiento del solicitante y los miembros de convivencia en el domicilio para el que se solicita la ayuda.",
+      "c": "Ser persona física o jurídica.",
+      "d": "Todas son correctas."
+    },
+    "correct": "c",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2021"
+  },
+  {
+    "id": "ts-2021-50",
+    "kind": "especifico",
+    "theme": "TS 2021",
+    "number": 50,
+    "text": "De las siguientes opciones, señala la que aparece recogida en el resumen inicial del Plan Estratégico de Salud Mental 2018-2020:",
+    "options": {
+      "a": "En la Comunidad de Madrid las enfermedades neuropsiquiátricas constituyen la primera causa de carga de enfermedad en la población. Además, estas enfermedades tienen un peso especialmente alto en los jóvenes y adultos menores de 45 años.",
+      "b": "En la Comunidad de Madrid las enfermedades neuropsiquiátricas constituyen la primera causa de carga de enfermedad en la población. Además, estas enfermedades tienen un peso especialmente alto en los adultos mayores de 45 años.",
+      "c": "Se ha producido un incremento de la demanda creciente de atención por problemas de salud mental, que se estima se mantendrá en el futuro, tanto en población de adultos como especialmente en la de niños adolescentes. Sin embargo, ha habido una reducción significativa de usuarios con trastorno mental grave (TMG) incluidos en programas de continuidad de cuidados de los Centros de Salud Mental.",
+      "d": "La respuesta, hasta ahora, a esta demanda creciente y compleja por los Servicios de Psiquiatría y Salud Mental ha resultado ineficiente, a causa del contexto organizativo deficiente, siendo la mejora de este contexto uno de los retos que recoge este Plan."
+    },
+    "correct": "a",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2021"
+  },
+  {
+    "id": "ts-2021-51",
+    "kind": "especifico",
+    "theme": "TS 2021",
+    "number": 51,
+    "text": "Según la ley 45/2015 del 14 de octubre de Voluntariado, se consideran ámbitos de actuación del voluntariado:",
+    "options": {
+      "a": "Voluntariado Protección Civil",
+      "b": "Voluntariado Ambiental",
+      "c": "Voluntariado Social",
+      "d": "Todas las anteriores son correctas"
+    },
+    "correct": "d",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2021"
+  },
+  {
+    "id": "ts-2021-52",
+    "kind": "especifico",
+    "theme": "TS 2021",
+    "number": 52,
+    "text": "¿Cuál es la principal diferencia entre cooperante y voluntario de una ongd?",
+    "options": {
+      "a": "La principal diferencia reside en que el voluntario no tiene una relación contractual con la ongd, mientras que el cooperante es un profesional contratado por la ongd según la legislación laboral aplicable.",
+      "b": "La principal diferencia reside en que el voluntario realiza su actividad de forma esporádica, mientras que el cooperante la realiza de forma continuada.",
+      "c": "La principal diferencia reside en que el voluntario tiene una relación contractual con la ongd, mientras que el cooperante no la tiene",
+      "d": "No existen diferencias."
+    },
+    "correct": "a",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2021"
+  },
+  {
+    "id": "ts-2021-53",
+    "kind": "especifico",
+    "theme": "TS 2021",
+    "number": 53,
+    "text": "El Centro Regional de Coordinación y Valoración Infantil, es un órgano colegiado adscrito a:",
+    "options": {
+      "a": "La Consejería de PolíticasSociales y Familia",
+      "b": "La Consejería de Educación y Juventud",
+      "c": "La Consejería de Políticas Sociales, Familias, Igualdad y Natalidad",
+      "d": "La Consejería de Servicios Sociales y Familia"
+    },
+    "correct": null,
+    "issue": true,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2021",
+    "note": "Pregunta anulada por el tribunal"
+  },
+  {
+    "id": "ts-2021-54",
+    "kind": "especifico",
+    "theme": "TS 2021",
+    "number": 54,
+    "text": "A qué concepto pertenece la siguiente definición: “Estado de carácter permanente en que se encuentran las personas que, por razones derivadas de la edad, la enfermedad o la discapacidad, y ligadas a la falta o a la pérdida de autonomía física, mental, intelectual o sensorial, precisan de la atención de otra u otras personas o ayudas importantes para realizar actividades básicas de la vida diaria:",
+    "options": {
+      "a": "Discapacidad",
+      "b": "Incapacidad Laboral",
+      "c": "Dependencia",
+      "d": "Ninguna de las anteriores es correcta"
+    },
+    "correct": "c",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2021"
+  },
+  {
+    "id": "ts-2021-55",
+    "kind": "especifico",
+    "theme": "TS 2021",
+    "number": 55,
+    "text": "¿Cómo se constituye el acogimiento familiar?:",
+    "options": {
+      "a": "Mediante resolución administrativa o resolución judicial.",
+      "b": "Mediante resolución administrativa.",
+      "c": "Mediante resolución resolución judicial.",
+      "d": "Mediante contrato."
+    },
+    "correct": "a",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2021"
+  },
+  {
+    "id": "ts-2021-56",
+    "kind": "especifico",
+    "theme": "TS 2021",
+    "number": 56,
+    "text": "“Aumentar significativamente el número de personas sin hogar que se reintegran en la sociedad”, es un objetivo de:",
+    "options": {
+      "a": "Estrategia de Inclusión Social 2016-2021 de la Comunidad de Madrid",
+      "b": "Plan de Inclusión de Personas Sin Hogar 2015-2020 de la Comunidad de Madrid",
+      "c": "Estrategia Europea 2020",
+      "d": "Plan de Inclusión de Personas Sin Hogar 2016-2021 de la Comunidad de Madrid."
+    },
+    "correct": "d",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2021"
+  },
+  {
+    "id": "ts-2021-57",
+    "kind": "especifico",
+    "theme": "TS 2021",
+    "number": 57,
+    "text": "Según la ley de ordenación de las profesiones sanitarias, se recoge en sus principios generales que para ejercer una profesión sanitaria, serán requisitos imprescindibles:",
+    "options": {
+      "a": "Estar colegiado en todo momento",
+      "b": "Estar colegiado, cuando una ley estatal así lo establezca",
+      "c": "No es necesario estar colegiado en ningún caso",
+      "d": "Estar colegiado cuando una ley autonómica así lo establezca."
+    },
+    "correct": "b",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2021"
+  },
+  {
+    "id": "ts-2021-58",
+    "kind": "especifico",
+    "theme": "TS 2021",
+    "number": 58,
+    "text": "Señala la afirmación correcta:",
+    "options": {
+      "a": "La atención especializada comprende las actividades asistenciales, diagnósticas, terapéuticas y de rehabilitación y cuidados, así como aquellas de promoción de la salud, educación sanitaria y prevención de la enfermedad, cuya naturaleza aconseja que se realicen en este nivel",
+      "b": "La atención primaria comprende las actividades asistenciales, diagnósticas, terapéuticas y de rehabilitación y cuidados, así como aquellas de promoción de la salud, educación sanitaria y prevención de la enfermedad, cuya naturaleza aconseja que se realicen en este segundo nivel",
+      "c": "La atención especializada comprende las actividades asistenciales, diagnósticas, terapéuticas y de rehabilitación y cuidados, así como aquellas de promoción de la salud, educación sanitaria y prevención de la enfermedad susceptibles de ser atendidos por el primer nivel asistencial.",
+      "d": "La atención de urgencia comprende las actividades asistenciales, diagnósticas, terapéuticas y de rehabilitación y cuidados, así como aquellas de promoción de la salud, educación sanitaria y prevención de la enfermedad."
+    },
+    "correct": "a",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2021"
+  },
+  {
+    "id": "ts-2021-59",
+    "kind": "especifico",
+    "theme": "TS 2021",
+    "number": 59,
+    "text": "¿En quécapítulo de la Ley 14/1986 se establece la necesaria coordinación con los Servicios Sociales?",
+    "options": {
+      "a": "Capítulo I Principios generales",
+      "b": "Capítulo II De las actuaciones sanitarias del sistema de salud",
+      "c": "Capítulo III De la salud mental",
+      "d": "CAPÍTULO V De la intervención pública en relación con la salud individual colectiva"
+    },
+    "correct": "c",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2021"
+  },
+  {
+    "id": "ts-2021-60",
+    "kind": "especifico",
+    "theme": "TS 2021",
+    "number": 60,
+    "text": "Para solicitar cita con el trabajador social de su centro de salud",
+    "options": {
+      "a": "Puede solicitar la cita directamente en la Unidad de Atención al Usuario de su centro de salud.",
+      "b": "Debe ser derivado por su médico de atención primaria o pediatra.",
+      "c": "Puede solicitar cita a través de la APP de gestión de cita sanitaria",
+      "d": "Debe ser derivado por su enfermero"
+    },
+    "correct": "a",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2021"
+  },
+  {
+    "id": "ts-2021-61",
+    "kind": "especifico",
+    "theme": "TS 2021",
+    "number": 61,
+    "text": "El equipo multiprofesional de los centros de rehabilitación psicosocial (CRPS) está compuesto por:",
+    "options": {
+      "a": "Un director, psicólogos, trabajador social, terapeuta ocupacional, educadores y auxiliar administrativo.",
+      "b": "Un director, psicólogos, terapeuta ocupacional, educadores.",
+      "c": "Un director, psicólogos y educadores.",
+      "d": "Un director, psicólogos y terapeuta ocupacional."
+    },
+    "correct": "a",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2021"
+  },
+  {
+    "id": "ts-2021-62",
+    "kind": "especifico",
+    "theme": "TS 2021",
+    "number": 62,
+    "text": "¿Qué son los centros de rehabilitación psicosocial (CRPS) en la Comunidad de Madrid?",
+    "options": {
+      "a": "Son centros diurnos de atención psicosocial especializada, destinados a las personas con enfermedades mentales graves para ayudarles a recuperar el máximo grado de autonomía personal y social y promover su mantenimiento e integración en la comunidad, dando también apoyo a sus familias.",
+      "b": "Son centros comunitarios diurnos dirigidos a las personas con enfermedad mental grave con mayores dificultades de funcionamiento e integración.",
+      "c": "Son centros residenciales de atención psicosocial especializada, destinados a las personas con enfermedades mentales graves para ayudarles a recuperar el máximo grado de autonomía personal y social y promover su mantenimiento e integración en la comunidad, dando también apoyo a sus familias.",
+      "d": "No existen."
+    },
+    "correct": "a",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2021"
+  },
+  {
+    "id": "ts-2021-63",
+    "kind": "especifico",
+    "theme": "TS 2021",
+    "number": 63,
+    "text": "Entre las causas que confluyen en el consumo de alcohol, caben destacar:",
+    "options": {
+      "a": "La personalidad, el contexto social y familiar de la personalidad, El ambiente social y cultural",
+      "b": "La accesibilidad y permisividad que normaliza su consumo, lo que hace que incluso se deje de percibir como una droga., La publicidad, que siempre asocia el consumo de alcohol a la felicidad, la situación laboral",
+      "c": "La presencia cotidiana del alcohol en las relaciones interpersonales",
+      "d": "Todas son correctas"
+    },
+    "correct": "d",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2021"
+  },
+  {
+    "id": "ts-2021-64",
+    "kind": "especifico",
+    "theme": "TS 2021",
+    "number": 64,
+    "text": "¿Quéley autonómica regula la integración social del drogodependiente en su Capítulo IV artículo 23?",
+    "options": {
+      "a": "Ley 10/1999 de 21 de abril sobre protección de la seguridad ciudadana",
+      "b": "Ley 5/2002, de 27 junio de Drogodependencias y otros trastornos Adictivos de Comunidad de Madrid",
+      "c": "Ley 14/1986 del 25 de abril",
+      "d": "Ley 12/2001 de 21 de diciembre de Ordenación Sanitaria de la Comunidad de Madrid"
+    },
+    "correct": "b",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2021"
+  },
+  {
+    "id": "ts-2021-65",
+    "kind": "especifico",
+    "theme": "TS 2021",
+    "number": 65,
+    "text": "El Artículo 55 del Código Deontológico contiene que para poder ejercer la ruptura del secreto profesional se atenderá jerárquicamente a los siguientes principios:",
+    "options": {
+      "a": "Prioridad de protección de los derechos fundamentales de la persona usuaria o terceros especialmente protegidos por la Ley; principio de seguridad; principio de libertad de decisión",
+      "b": "Principio de seguridad; Prioridad de protección de los derechos fundamentales de la persona usuaria o terceros especialmente protegidos por la Ley; principio de libertad de decisión.",
+      "c": "Principio de libertad de decisión; Prioridad de protección de los derechos fundamentales de la persona usuaria o terceros especialmente protegidos por la Ley; principio de seguridad.",
+      "d": "Para ejercer la ruptura del secreto profesional no hay establecida jerarquía alguna en función de los principios a los que responde esta ruptura."
+    },
+    "correct": "a",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2021"
+  },
+  {
+    "id": "ts-2021-66",
+    "kind": "especifico",
+    "theme": "TS 2021",
+    "number": 66,
+    "text": "Señala cuál es la definición de las Escalas de Valoración Social que recoge el Preámbulo del Código Deontológico de Trabajo Social:",
+    "options": {
+      "a": "Instrumento científico que sirve para identificar situaciones sociales en un momento dado. Permite elaborar un diagnóstico social",
+      "b": "Instrumento social que sirve para identificar y valorar las situaciones sociales. Permite elaborar el diseño de intervención social.",
+      "c": "Instrumento estadístico quesirve para identificar situaciones sociales a través de la sistematización de la recogida de información. Permite elaborar un diagnóstico social",
+      "d": "La definición de las Escalas de Valoración no está recogida en el Preámbulo del Código Deontológico."
+    },
+    "correct": "a",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2021"
+  },
+  {
+    "id": "ts-2021-67",
+    "kind": "especifico",
+    "theme": "TS 2021",
+    "number": 67,
+    "text": "Los indicadores de evaluación pueden clasificarse en:",
+    "options": {
+      "a": "De realización, de resultado, de impacto, de eficacia y de eficiencia.",
+      "b": "De realización, de resultado y de impacto.",
+      "c": "De realización, de resultado y de eficacia.",
+      "d": "De realización, de resultado y de eficiencia."
+    },
+    "correct": "a",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2021"
+  },
+  {
+    "id": "ts-2021-68",
+    "kind": "especifico",
+    "theme": "TS 2021",
+    "number": 68,
+    "text": "Entre las ventajas de la utilización de preguntas abiertas en un cuestionario se encuentra:",
+    "options": {
+      "a": "La codificación.",
+      "b": "Proporciona una información más amplia y exacta, expresada en los propios términos de la persona encuestada.",
+      "c": "Favorece la comparación entre las respuestas.",
+      "d": "Reduce la ambigüedad de las respuestas."
+    },
+    "correct": "b",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2021"
+  },
+  {
+    "id": "ts-2021-69",
+    "kind": "especifico",
+    "theme": "TS 2021",
+    "number": 69,
+    "text": "¿En qué decreto se establece la estructura orgánica de la Consejería de Sanidad?",
+    "options": {
+      "a": "Decreto 108/2018 del 26 de noviembre",
+      "b": "Decreto 107/2019 del 26 de noviembre",
+      "c": "Decreto 107/2018 del 26 de noviembre",
+      "d": "Decreto 307/2019 del 26 de noviembre"
+    },
+    "correct": null,
+    "issue": true,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2021",
+    "note": "Pregunta anulada por el tribunal"
+  },
+  {
+    "id": "ts-2021-70",
+    "kind": "especifico",
+    "theme": "TS 2021",
+    "number": 70,
+    "text": "La Ley de Servicios Sociales de la Comunidad de Madrid:",
+    "options": {
+      "a": "Regula la participación en todos los centros públicos donde se presten servicios sociales",
+      "b": "No regula la participación en todos los centros públicos donde se presten servicios sociales",
+      "c": "No regula la participación en los centros privados dependientes de entidades colaboradoras",
+      "d": "No reglamenta la participación"
+    },
+    "correct": "a",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2021"
+  },
+  {
+    "id": "ts-2021-71",
+    "kind": "especifico",
+    "theme": "TS 2021",
+    "number": 71,
+    "text": "El Informe social es",
+    "options": {
+      "a": "Es un documento escrito, producto de un posicionamiento teórico y ético, y nunca podrá tener una finalidad práctica e instrumental",
+      "b": "Un dictamen técnico que sirve de instrumento documental que elabora y firma con carácter exclusivo el trabajador social",
+      "c": "Es una descripción o recopilación de datos que aparezcan en la ficha o historia social",
+      "d": "Un soporte documental en el que se consignan únicamente los datos sociofamiliares: componentes de la unidad familiar, perfil de los mismos, etc."
+    },
+    "correct": "b",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2021"
+  },
+  {
+    "id": "ts-2021-72",
+    "kind": "especifico",
+    "theme": "TS 2021",
+    "number": 72,
+    "text": "Entre las diferentes etapas de desarrollo de un grupo en trabajo social, la fase de admisión se conoce también como “contrato” porque:",
+    "options": {
+      "a": "Es imprescindible la firma de un contrato escrito entre el trabajador social y los miembros del grupo.",
+      "b": "El trabajador social y los miembros se comprometen a pasar al siguiente nivel.",
+      "c": "La firma de un contrato garantiza el cumplimiento de las normas grupales.",
+      "d": "La firma de un contrato facilita la consecución de los objetivos grupales"
+    },
+    "correct": "b",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2021"
+  },
+  {
+    "id": "ts-2021-73",
+    "kind": "especifico",
+    "theme": "TS 2021",
+    "number": 73,
+    "text": "El Eje II que contiene la Estrategia Madrileña contra la Violencia de Género 2016- 2021, se refiere a",
+    "options": {
+      "a": "Sensibilización y prevención",
+      "b": "Coordinación, seguimiento y evaluación",
+      "c": "Atención integral",
+      "d": "Ninguna de las anteriores es correcta"
+    },
+    "correct": "c",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2021"
+  },
+  {
+    "id": "ts-2021-74",
+    "kind": "especifico",
+    "theme": "TS 2021",
+    "number": 74,
+    "text": "El Observatorio Regional de Violencia de Género está compuesto por",
+    "options": {
+      "a": "46 puntos municipales",
+      "b": "50 puntos municipales",
+      "c": "54 puntos municipales",
+      "d": "58 puntos municipales"
+    },
+    "correct": "c",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2021"
+  },
+  {
+    "id": "ts-2021-75",
+    "kind": "especifico",
+    "theme": "TS 2021",
+    "number": 75,
+    "text": "La identificación, protección y asistencia a las víctimas de trata de seres humanos con fines de explotación sexual, se recoge en",
+    "options": {
+      "a": "La Estrategia Madrileña contra la Trata de Seres Humanos con Fines de Explotación Sexual de la Comunidad de Madrid, 2016-2021",
+      "b": "La Estrategia Madrileña contra la Trata de Seres Humanos con Fines de Explotación Sexual de la Comunidad de Madrid, 2017-2021",
+      "c": "La Estrategia Madrileña contra la Trata de Seres Humanos con Fines de Explotación Sexual de la Comunidad de Madrid, 2017-2022",
+      "d": "La Estrategia Madrileña contra la Trata de Seres Humanos con Fines de Explotación Sexual de la Comunidad de Madrid, 2018-2022"
+    },
+    "correct": "a",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2021"
+  },
+  {
+    "id": "ts-2021-76",
+    "kind": "especifico",
+    "theme": "TS 2021",
+    "number": 76,
+    "text": "El trabajo social con grupos es",
+    "options": {
+      "a": "Un método de intervención",
+      "b": "Un nivel de intervención",
+      "c": "Un ámbito de intervención",
+      "d": "Una metodología de intervención"
+    },
+    "correct": "b",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2021"
+  },
+  {
+    "id": "ts-2021-77",
+    "kind": "especifico",
+    "theme": "TS 2021",
+    "number": 77,
+    "text": "En las entrevistas, la repetición de la parte del contenido del mensaje que describe una situación, acontecimiento, persona o idea, se llama",
+    "options": {
+      "a": "Paráfrasis",
+      "b": "Reflejo",
+      "c": "Síntesis",
+      "d": "Clarificación"
+    },
+    "correct": "a",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2021"
+  },
+  {
+    "id": "ts-2021-78",
+    "kind": "especifico",
+    "theme": "TS 2021",
+    "number": 78,
+    "text": "¿Cuáles son los principios en los que asienta en trabajo social?",
+    "options": {
+      "a": "justicia social, los derechos humanos, la responsabilidad colectiva y el respeto a la diversidad",
+      "b": "justicia social y derechos humanos",
+      "c": "bienestar social y derechos humanos",
+      "d": "bienestar social, derechos humanos y justicia social"
+    },
+    "correct": "a",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2021"
+  },
+  {
+    "id": "ts-2021-79",
+    "kind": "especifico",
+    "theme": "TS 2021",
+    "number": 79,
+    "text": "El trabajo social lucha por",
+    "options": {
+      "a": "facilitar el cambio y el desarrollo social",
+      "b": "facilitar el cambio y la liberación de las personas",
+      "c": "facilitar el cambio, el fortalecimiento y la liberación de las personas",
+      "d": "facilitar el cambio social, el desarrollo social, la cohesión social, el fortalecimiento y la liberación de las personas"
+    },
+    "correct": "d",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2021"
+  },
+  {
+    "id": "ts-2021-80",
+    "kind": "especifico",
+    "theme": "TS 2021",
+    "number": 80,
+    "text": "El principio de autodeterminación en trabajo social individualizado (“casework”) es",
+    "options": {
+      "a": "reconocimiento práctico del derecho y la necesidad del cliente de elegir por sí mismo y adoptar sus propias decisiones en el proceso del “casework”",
+      "b": "el deber del trabajador/a social de respetar el derecho y la necesidad del cliente de elegir por sí mismo y adoptar sus propias decisiones en el proceso del “casework”",
+      "c": "reconocimiento práctico del derecho y la necesidad delcliente de elegir por sí mismo y adoptar sus propias decisiones en el proceso del “casework” y el deber del trabajador/a social de respetar el derecho y la necesidad del cliente de elegir por sí mismo y adoptar sus propias decisiones en el proceso del “casework”",
+      "d": "reconocimiento práctico del derecho y la necesidad del cliente de elegir por sí mismo y adoptar sus propias decisiones en el proceso del “casework” y el deber del trabajador/a social de respetar el derecho y la necesidad del cliente de elegir por sí mismo y adoptar sus propias decisiones en el proceso del “casework”. Derecho del cliente a la autodeterminación se halla limitado por su capacidad para adoptar decisiones de manera positiva y constructiva, por el marco general de las leyes civiles y morales y por el régimen de la organización."
+    },
+    "correct": "d",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2021"
+  },
+  {
+    "id": "ts-2026-1",
+    "kind": "especifico",
+    "theme": "TS 2026",
+    "number": 1,
+    "text": "¿A quién le corresponde promover las condiciones para que la libertad y la igualdad del individuo y de los grupos en que se integra sean reales y efectivas?",
+    "options": {
+      "a": "A los poderes públicos",
+      "b": "Al Gobierno",
+      "c": "A las Cortes Generales",
+      "d": "A los ciudadanos"
+    },
+    "correct": "a",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2026"
+  },
+  {
+    "id": "ts-2026-2",
+    "kind": "especifico",
+    "theme": "TS 2026",
+    "number": 2,
+    "text": "Según la Constitución Española, los ciudadanos y los poderes públicos están sujetos a:",
+    "options": {
+      "a": "La Constitución y a la ley.",
+      "b": "La ley y al resto del ordenamiento jurídico.",
+      "c": "La Constitución y al resto del ordenamiento jurídico.",
+      "d": "La Constitución, la ley y al resto del ordenamiento jurídico."
+    },
+    "correct": "c",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2026"
+  },
+  {
+    "id": "ts-2026-3",
+    "kind": "especifico",
+    "theme": "TS 2026",
+    "number": 3,
+    "text": "Según el Artículo 27 de la Ley Orgánica 3/1983, de 25 de febrero, de Estatuto de Autonomía de la Comunidad de Madrid, corresponde a la Comunidad de Madrid el desarrollo legislativo, la potestad reglamentaria y la ejecución de las siguientes materias:",
+    "options": {
+      "a": "Régimen jurídico y sistema de responsabilidad de la Administración pública de la Comunidad de Madrid y los entes públicos dependientes de ella, así como el régimen estatutario de sus funcionarios. Contratos y concesiones administrativas, en el ámbito de competencias de la Comunidad de Madrid.",
+      "b": "Gestión de la asistencia sanitaria de la Seguridad Social, de acuerdo con lo previsto en la materia 17. a del apartado 1 del artículo 149 de la Constitución, reservándose el Estado la alta inspección conducente al cumplimiento de la función a que se refiere este precepto.",
+      "c": "Gestión de las prestaciones y servicios sociales del sistema de Seguridad Social: Inserso. La determinación de las prestaciones del sistema, los requisitos para establecer la condición de beneficiario y la financiación se efectuarán de acuerdo con las normas establecidas por el Estado en el ejercicio de sus competencias, de conformidad con lo dispuesto en la materia 17. a del apartado 1 del artículo 149 de la Constitución.",
+      "d": "Crédito, banca y seguros, de acuerdo con las previsiones de las reglas 6ª, 11ª y 13ª del apartado 1 del artículo 149 de la Constitución."
+    },
+    "correct": "a",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2026"
+  },
+  {
+    "id": "ts-2026-4",
+    "kind": "especifico",
+    "theme": "TS 2026",
+    "number": 4,
+    "text": "Según el artículo 139 de la Constitución Española:",
+    "options": {
+      "a": "Todos los españoles tienen los mismos derechos y obligaciones en cualquier parte del territorio del Estado y ninguna autoridad podrá adoptar medidas que directa o indirectamente obstaculicen la libertad de circulación y establecimiento de las personas y la libre circulación de bienes en todo el territorio español.",
+      "b": "Todos los españoles tienen los mismos derechos y obligaciones en cualquier parte del territorio del Estado y las autoridades podrán adoptar medidas que directa o indirectamente obstaculicen la libertad de circulación y establecimiento de las personas y la libre circulación de bienes en todo el territorio español.",
+      "c": "Todos los españoles tienen los derechos y obligaciones recogidos en sus diferentes estatutos de autonomía diferenciados por la normativa legal recogida en esta y las autoridades podrán adoptar medidas que directa o indirectamente obstaculicen la libertad de circulación y establecimiento de las personas y la libre circulación de bienes en todo el territorio español.",
+      "d": "Todos los españoles tienen los derechos y obligaciones recogidos en sus diferentes estatutos de autonomía diferenciados por la normativa legal recogida en esta y ninguna autoridad podrá adoptar medidas que directa o indirectamente obstaculicen la libertad de circulación y establecimiento de las personas y la libre circulación de bienes en todo el territorio español."
+    },
+    "correct": "a",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2026"
+  },
+  {
+    "id": "ts-2026-5",
+    "kind": "especifico",
+    "theme": "TS 2026",
+    "number": 5,
+    "text": "Según el Reglamento de la Asamblea de Madrid, aprobado por el pleno en su sesión de 7 de febrero de 2019, el Diputado perderá su plena condición por las siguientes causas:",
+    "options": {
+      "a": "Por sentencia judicial firme que anule la elección o la proclamación como Diputado electo.",
+      "b": "En los casos en que así proceda por incumplimiento de los deberes de los Diputados, en los términos establecidos en el presente Reglamento.",
+      "c": "Cuando se declare la situación personal de prisión provisional del Diputado encausado y durante el tiempo que dure la misma.",
+      "d": "Cuando una sentencia judicial de cualquier instancia implique la imposibilidad de ejercer la función parlamentaria."
+    },
+    "correct": "a",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2026"
+  },
+  {
+    "id": "ts-2026-6",
+    "kind": "especifico",
+    "theme": "TS 2026",
+    "number": 6,
+    "text": "¿A quién le corresponde aprobar la estructura orgánica de las Consejerías?",
+    "options": {
+      "a": "A la Asamblea.",
+      "b": "Al Consejo de Gobierno.",
+      "c": "A las Cortes Generales.",
+      "d": "Al Presidente."
+    },
+    "correct": "b",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2026"
+  },
+  {
+    "id": "ts-2026-7",
+    "kind": "especifico",
+    "theme": "TS 2026",
+    "number": 7,
+    "text": "¿Qué norma de la UE tiene alcance general, es obligatoria en todos sus elementos y es directamente aplicable en cada estado miembro?",
+    "options": {
+      "a": "Directiva.",
+      "b": "Reglamento.",
+      "c": "Decisión.",
+      "d": "Recomendación."
+    },
+    "correct": "b",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2026"
+  },
+  {
+    "id": "ts-2026-8",
+    "kind": "especifico",
+    "theme": "TS 2026",
+    "number": 8,
+    "text": "El Código Civil español, aunque no lo recoge como fuente directa del ordenamiento jurídico español, reconoce como complemento del ordenamiento jurídico:",
+    "options": {
+      "a": "La ley",
+      "b": "La costumbre del derecho",
+      "c": "La jurisprudencia y la doctrina jurídica",
+      "d": "Los principios generales"
+    },
+    "correct": "c",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2026"
+  },
+  {
+    "id": "ts-2026-9",
+    "kind": "especifico",
+    "theme": "TS 2026",
+    "number": 9,
+    "text": "Además del resto de derechos previstos en la Ley del Procedimiento Administrativo Común de las Administraciones Públicas, los interesados en un procedimiento administrativo tienen los siguientes derechos:",
+    "options": {
+      "a": "A conocer, en cualquier momento, el estado de la tramitación de los procedimientos en los que tengan la condición de interesados.",
+      "b": "A no presentar documentos originales salvo que, de manera excepcional, la normativa reguladora aplicable establezca lo contrario.",
+      "c": "A actuar asistidos de asesor cuando lo consideren conveniente en defensa de sus intereses.",
+      "d": "Todas las respuestas anteriores son correctas."
+    },
+    "correct": "d",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2026"
+  },
+  {
+    "id": "ts-2026-10",
+    "kind": "especifico",
+    "theme": "TS 2026",
+    "number": 10,
+    "text": "¿Qué motivo produce la declaración de nulidad de un acto administrativo, según la Ley 39/2015?:",
+    "options": {
+      "a": "El defecto de forma del procedimiento.",
+      "b": "Que se realice fuera del tiempo establecido.",
+      "c": "Que sea constitutivo de infracción penal o se dicte como consecuencia de ésta.",
+      "d": "Todas las respuestas anteriores son correctas."
+    },
+    "correct": "c",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2026"
+  },
+  {
+    "id": "ts-2026-11",
+    "kind": "especifico",
+    "theme": "TS 2026",
+    "number": 11,
+    "text": "Las causas para la revisión de oficio de un acto administrativo según la Ley 39/2015 son:",
+    "options": {
+      "a": "Actos dictados por un órgano manifiestamente incompetente.",
+      "b": "Actos que vulneren el contenido de la Constitución, leyes u otras normas reglamentarias.",
+      "c": "Actos dictados en el ejercicio de las potestades regladas que no se ajusten a los hechos, fundamentos de derecho o competencias.",
+      "d": "Todas las respuestas anteriores son causas para la revisión de oficio de un acto administrativo."
+    },
+    "correct": "d",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2026"
+  },
+  {
+    "id": "ts-2026-12",
+    "kind": "especifico",
+    "theme": "TS 2026",
+    "number": 12,
+    "text": "La Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público, recoge que los medios o soportes en que se almacenen documentos, deberán contar con medidas de seguridad, de acuerdo con lo previsto en el Esquema Nacional de Seguridad, que garanticen la integridad, autenticidad, confidencialidad, calidad, protección y conservación de los documentos almacenados, asegurando:",
+    "options": {
+      "a": "La identificación de los usuarios y el control de accesos, el cumplimiento de las garantías previstas en la legislación de protección de datos.",
+      "b": "La recuperación y conservación a largo plazo de los documentos electrónicos producidos por las Administraciones Públicas que así lo requieran, de acuerdo con las especificaciones sobre el ciclo de vida de los servicios y sistemas utilizados.",
+      "c": "Las respuestas A y B son correctas.",
+      "d": "Ninguna de las anteriores."
+    },
+    "correct": "c",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2026"
+  },
+  {
+    "id": "ts-2026-13",
+    "kind": "especifico",
+    "theme": "TS 2026",
+    "number": 13,
+    "text": "Según la Ley 19/2013 de transparencia, acceso a la información pública y buen gobierno, el Portal de la Transparencia contendrá información publicada de acuerdo con las prescripciones técnicas que se establezcan reglamentariamente que deberán adecuarse a los siguientes principios. ¿Cuál NO se recoge como tal?",
+    "options": {
+      "a": "Interoperabilidad.",
+      "b": "Compatibilidad.",
+      "c": "Accesibilidad.",
+      "d": "Reutilización."
+    },
+    "correct": "b",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2026"
+  },
+  {
+    "id": "ts-2026-14",
+    "kind": "especifico",
+    "theme": "TS 2026",
+    "number": 14,
+    "text": "Según la Ley 19/2013 de transparencia, acceso a la información pública y buen gobierno, cuando la información contuviera datos especialmente protegidos:",
+    "options": {
+      "a": "La publicidad no podrá llevarse a cabo.",
+      "b": "La publicidad solo se llevará a cabo previa disociación de los mismos.",
+      "c": "La publicidad solo se llevará a cabo previo consentimiento de las personas implicadas.",
+      "d": "Ninguna opción es correcta."
+    },
+    "correct": "b",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2026"
+  },
+  {
+    "id": "ts-2026-15",
+    "kind": "especifico",
+    "theme": "TS 2026",
+    "number": 15,
+    "text": "¿Cuál de las siguientes definiciones corresponde al “responsable del tratamiento” según el Reglamento General de Protección de Datos?",
+    "options": {
+      "a": "La persona física o jurídica que almacena los datos personales en un sistema informático.",
+      "b": "La persona física o jurídica, autoridad pública, servicio u otro organismo que trata los datos por cuenta de un tercero.",
+      "c": "La persona física o jurídica, autoridad pública, servicio u otro organismo que determina los fines y medios del tratamiento de datos personales.",
+      "d": "Cualquier persona que recoja datos personales sin consentimiento."
+    },
+    "correct": "c",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2026"
+  },
+  {
+    "id": "ts-2026-16",
+    "kind": "especifico",
+    "theme": "TS 2026",
+    "number": 16,
+    "text": "En la Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, se establecen unas condiciones especiales de ejecución del contrato de carácter social, ético, medioambiental o de otro orden. ¿Cuál de ellas NO figura?",
+    "options": {
+      "a": "Donación de parte del beneficio a ONG locales",
+      "b": "La reducción de las emisiones de gases de efecto invernadero",
+      "c": "Contratar un número de personas con discapacidad superior al que exige la legislación nacional",
+      "d": "Garantizar la seguridad y la protección de la salud en el lugar de trabajo"
+    },
+    "correct": "a",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2026"
+  },
+  {
+    "id": "ts-2026-17",
+    "kind": "especifico",
+    "theme": "TS 2026",
+    "number": 17,
+    "text": "Según el régimen disciplinario reflejado en el texto refundido de la Ley del Estatuto Básico del Empleado Público donde se recoge la regulación de las faltas disciplinarias, el incumplimiento del deber de respeto a la Constitución y a los respectivos Estatutos de Autonomía de las comunidades autónomas y ciudades de Ceuta y Melilla, en el ejercicio de la función pública supone una falta",
+    "options": {
+      "a": "Muy grave",
+      "b": "Grave",
+      "c": "Leve",
+      "d": "Este incumplimiento no viene recogido en dicho texto"
+    },
+    "correct": "a",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2026"
+  },
+  {
+    "id": "ts-2026-18",
+    "kind": "especifico",
+    "theme": "TS 2026",
+    "number": 18,
+    "text": "¿Qué órgano remite el proyecto de Ley de Presupuestos a la Asamblea de Madrid?",
+    "options": {
+      "a": "La Consejería competente en materia de Hacienda.",
+      "b": "El Tribunal de Cuentas.",
+      "c": "La Intervención General.",
+      "d": "El Consejo de Gobierno."
+    },
+    "correct": "d",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2026"
+  },
+  {
+    "id": "ts-2026-19",
+    "kind": "especifico",
+    "theme": "TS 2026",
+    "number": 19,
+    "text": "La Ley 3/2016, de 22 de julio, de Protección Integral contra LGTBIfobia y la Discriminación por Razón de Orientación e Identidad Sexual en la Comunidad de Madrid, en su Art. 3, señala entre otras definiciones, los siguientes tipos de discriminación:",
+    "options": {
+      "a": "Directa, indirecta, unilateral, multilateral y por omisión.",
+      "b": "Directa, indirecta, múltiple y por asociación.",
+      "c": "Absoluta, parcial, directa, semidirecta e indirecta.",
+      "d": "Personal, familiar, grupal y social."
+    },
+    "correct": "b",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2026"
+  },
+  {
+    "id": "ts-2026-20",
+    "kind": "especifico",
+    "theme": "TS 2026",
+    "number": 20,
+    "text": "Según la Memoria estadística 2024 del Programa Madrileño de Información y Atención LGTBI de la Comunidad de Madrid, la principal problemática atendida en dicho programa ha sido:",
+    "options": {
+      "a": "Atención familiar.",
+      "b": "Autoaceptación.",
+      "c": "Salud.",
+      "d": "Recursos sociales."
+    },
+    "correct": "d",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2026"
+  },
+  {
+    "id": "ts-2026-21",
+    "kind": "especifico",
+    "theme": "TS 2026",
+    "number": 21,
+    "text": "El planteamiento de Juan Luis Vives en De subventione pauperum (1525) supuso un cambio de paradigma en la atención a la pobreza. ¿Cuál de las siguientes afirmaciones refleja mejor este cambio y su impacto en el desarrollo de políticas sociales?",
+    "options": {
+      "a": "Sustituyó la ayuda privada por la pública, proponiendo que el Estado asumiera la responsabilidad sin intervención comunitaria.",
+      "b": "Propuso que la ayuda se limitara a los pobres “merecedores”, excluyendo a quienes no pudieran demostrar buena conducta.",
+      "c": "Introdujo la idea de que la asistencia debía ser planificada, vinculada al conocimiento de las necesidades reales y orientada a la reintegración social mediante el trabajo.",
+      "d": "Defendió que la pobreza era un problema moral, por lo que la solución debía centrarse en la corrección espiritual del individuo."
+    },
+    "correct": "c",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2026"
+  },
+  {
+    "id": "ts-2026-22",
+    "kind": "especifico",
+    "theme": "TS 2026",
+    "number": 22,
+    "text": "¿Qué modelo de bienestar prioriza la familia como red central de protección?",
+    "options": {
+      "a": "Socialdemócrata",
+      "b": "Liberal",
+      "c": "Mediterráneo",
+      "d": "Universalista extremo"
+    },
+    "correct": "c",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2026"
+  },
+  {
+    "id": "ts-2026-23",
+    "kind": "especifico",
+    "theme": "TS 2026",
+    "number": 23,
+    "text": "Señale la opción correcta respecto a las medidas financiadas por el FSE+:",
+    "options": {
+      "a": "Una mejora del equilibrio entre la vida laboral y la familiar, en particular mediante el acceso a unos servicios asequibles de atención a la infancia y de atención a personas dependientes.",
+      "b": "Promoción de la introducción de sistemas de formación dual y de formación de aprendices.",
+      "c": "Promoción de la adaptación de los trabajadores, las empresas y los emprendedores al cambio, el envejecimiento activo y saludable y un entorno de trabajo saludable y bien adaptado que aborde los riesgos para la salud.",
+      "d": "Todas son correctas."
+    },
+    "correct": "d",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2026"
+  },
+  {
+    "id": "ts-2026-24",
+    "kind": "especifico",
+    "theme": "TS 2026",
+    "number": 24,
+    "text": "El derecho subjetivo a los servicios sociales se reconoce principalmente a través de:",
+    "options": {
+      "a": "La Constitución",
+      "b": "Leyes estatales básicas",
+      "c": "Leyes autonómicas",
+      "d": "Reglamentos municipales"
+    },
+    "correct": "c",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2026"
+  },
+  {
+    "id": "ts-2026-25",
+    "kind": "especifico",
+    "theme": "TS 2026",
+    "number": 25,
+    "text": "De acuerdo con la Ley de Servicios Sociales de la Comunidad de Madrid, una prestación garantizada se caracteriza porque:",
+    "options": {
+      "a": "Depende de disponibilidad presupuestaria",
+      "b": "Es discrecional",
+      "c": "Constituye un derecho subjetivo",
+      "d": "Se concede por urgencia social"
+    },
+    "correct": "c",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2026"
+  },
+  {
+    "id": "ts-2026-26",
+    "kind": "especifico",
+    "theme": "TS 2026",
+    "number": 26,
+    "text": "En la organización territorial del Sistema Público de Servicios Sociales, ¿qué documento define las zonas de atención social primaria y especializada?",
+    "options": {
+      "a": "Cartera de Servicios Sociales",
+      "b": "Mapa de Servicios Sociales",
+      "c": "Estatuto de Autonomía",
+      "d": "Plan Concertado"
+    },
+    "correct": "b",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2026"
+  },
+  {
+    "id": "ts-2026-27",
+    "kind": "especifico",
+    "theme": "TS 2026",
+    "number": 27,
+    "text": "La inscripción en el Registro de Entidades, Centros y Servicios de Atención Social es el acto en virtud del cual se deja constancia, de oficio y a efectos de publicidad:",
+    "options": {
+      "a": "Únicamente de las entidades públicas, de servicios sociales y de los centros de servicios sociales de ellas dependientes, así como de las comunicaciones o autorizaciones y, en su caso, acreditaciones otorgadas a las mismas. Asimismo, se inscribirán los conciertos sociales formalizados.",
+      "b": "Únicamente de las entidades privadas, de servicios sociales y de los centros de servicios sociales de ellas dependientes, así como de las comunicaciones o autorizaciones y, en su caso, acreditaciones otorgadas a las mismas. Asimismo, se inscribirán los conciertos sociales formalizados.",
+      "c": "De las entidades, públicas o privadas, de servicios sociales y de los centros de servicios sociales de ellas dependientes, así como de las comunicaciones o autorizaciones y, en su caso, acreditaciones otorgadas a las mismas. Asimismo, se inscribirán los conciertos sociales formalizados.",
+      "d": "De las entidades, públicas o privadas, de servicios sociales y de los centros de servicios sociales de ellas dependientes, así como de las comunicaciones o autorizaciones y, en su caso, acreditaciones otorgadas a las mismas. En todo caso, no se inscribirán los conciertos sociales formalizados."
+    },
+    "correct": "c",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2026"
+  },
+  {
+    "id": "ts-2026-28",
+    "kind": "especifico",
+    "theme": "TS 2026",
+    "number": 28,
+    "text": "En el marco de los servicios sociales, la diferencia esencial entre prestaciones de servicio y económicas radica en",
+    "options": {
+      "a": "Su titularidad administrativa",
+      "b": "El tipo de necesidad que atienden",
+      "c": "La forma de provisión y contenido material",
+      "d": "El nivel competencial"
+    },
+    "correct": "c",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2026"
+  },
+  {
+    "id": "ts-2026-29",
+    "kind": "especifico",
+    "theme": "TS 2026",
+    "number": 29,
+    "text": "Según la Ley 12/2022, de 21 de diciembre, de Servicios Sociales de la Comunidad de Madrid en su artículo 72, el instrumento no contractual que permite la realización total o parcial de programas sociales, así como la provisión de prestaciones en el marco del Sistema Público de Servicios Sociales, por entidades privadas, se entiende como:",
+    "options": {
+      "a": "Convenio de colaboración",
+      "b": "Contrato con las Administraciones Públicas",
+      "c": "Concierto Social",
+      "d": "Subvención"
+    },
+    "correct": "c",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2026"
+  },
+  {
+    "id": "ts-2026-30",
+    "kind": "especifico",
+    "theme": "TS 2026",
+    "number": 30,
+    "text": "El IMSERSO tiene entre sus competencias previstas en el Real Decreto 1226/2005, de 13 de octubre:",
+    "options": {
+      "a": "La valoración y el reconocimiento de las situaciones de dependencia y la elaboración de los programas individuales de atención de acuerdo con lo dispuesto en la Ley 39/2006, de 14 de diciembre.",
+      "b": "La coordinación con los organismos competentes vinculados a la gestión de los servicios del Sistema para la Autonomía y Atención a la Dependencia y de la red pública de los servicios sociales de atención a personas mayores.",
+      "c": "La propuesta, gestión y seguimiento de planes de servicios sociales de ámbito estatal en las áreas de personas mayores y de personas dependientes.",
+      "d": "El impulso de mecanismos que garanticen la prevención y promoción de la autonomía personal de las personas mayores y de las personas dependientes a través de la red pública de servicios sociales de atención a personas mayores y de dependencia y la colaboración con otras administraciones públicas."
+    },
+    "correct": "c",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2026"
+  },
+  {
+    "id": "ts-2026-31",
+    "kind": "especifico",
+    "theme": "TS 2026",
+    "number": 31,
+    "text": "Están comprendidos en el sistema de la Seguridad Social, a efectos de las prestaciones contributivas:",
+    "options": {
+      "a": "Trabajadores por cuenta ajena.",
+      "b": "Socios trabajadores de cooperativas de trabajo asociado.",
+      "c": "Estudiantes.",
+      "d": "Todas las respuestas son correctas."
+    },
+    "correct": "d",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2026"
+  },
+  {
+    "id": "ts-2026-32",
+    "kind": "especifico",
+    "theme": "TS 2026",
+    "number": 32,
+    "text": "¿Cuáles son las cuantías generales que se cobran en el caso de un subsidio por agotamiento de la prestación contributiva o un subsidio por estar en situación de desempleo habiendo cotizado menos de 360 días?",
+    "options": {
+      "a": "Primeros 6 meses = 95% IPREM, siguientes 6 meses = 90% IPREM, resto = 80% IPREM",
+      "b": "Primeros 6 meses = 95% SMI, siguientes 6 meses = 90% SMI, resto = 80% SMI",
+      "c": "Durante todo el periodo reconocido 80% IPREM",
+      "d": "Durante todo el periodo reconocido 80% SMI"
+    },
+    "correct": "a",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2026"
+  },
+  {
+    "id": "ts-2026-33",
+    "kind": "especifico",
+    "theme": "TS 2026",
+    "number": 33,
+    "text": "En la Pensión No Contributiva de Incapacidad, la residencia legal exigida es:",
+    "options": {
+      "a": "10 años, de los cuales 2 deberán ser consecutivos e inmediatamente anteriores.",
+      "b": "5 años, de los cuales 2 deberán ser consecutivos e inmediatamente anteriores.",
+      "c": "3 años en total, sin necesidad de continuidad.",
+      "d": "2 años, siendo 1 de carácter continuado e inmediatamente anterior."
+    },
+    "correct": "b",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2026"
+  },
+  {
+    "id": "ts-2026-34",
+    "kind": "especifico",
+    "theme": "TS 2026",
+    "number": 34,
+    "text": "¿Cuál de los siguientes es un eje estratégico de la Estrategia de Prevención y Lucha contra la Pobreza y la Exclusión Social 2024-2030?",
+    "options": {
+      "a": "Promover la privatización de los sistemas de protección social",
+      "b": "Garantizar recursos para la ciudadanía",
+      "c": "Sustitución de los servicios sociales comunitarios",
+      "d": "Centralización competencial en el Estado"
+    },
+    "correct": "b",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2026"
+  },
+  {
+    "id": "ts-2026-35",
+    "kind": "especifico",
+    "theme": "TS 2026",
+    "number": 35,
+    "text": "Según al Art. 14.1 de la Ley 12/2022, de 21 de diciembre de Servicios Sociales de la Comunidad de Madrid, la Atención Social Primaria:",
+    "options": {
+      "a": "Constituye la vía normalizada de acceso al Servicio Público de Servicios Sociales. Tiene carácter polivalente y ofrece una atención social individualizada, específica, cercana y en el propio entorno de la persona.",
+      "b": "Comprende el ámbito de actividad que, atendiendo a las necesidades singulares de personas, grupos y/o comunidad, realiza la programación, implantación y desarrollo de acciones que requieren la dotación y participación de recursos materiales, técnicos y profesionales, capaces de ofrecer apoyo y soluciones adaptadas al perfil especial de dichas necesidades.",
+      "c": "Comprende el ámbito de actividad que atiende a las necesidades específicas de personas, grupos o comunidades mediante el desarrollo de actuaciones en equipamientos adecuados para dicha atención con la finalidad de superar sus necesidades y problemas con apoyo de recursos y prestaciones específicas.",
+      "d": "Constituye la vía de acceso al Servicio Público de Servicios Sociales y comprende el ámbito de actividad que, atendiendo a las necesidades singulares de personas o grupos, realiza la programación, implantación y desarrollo de acciones que requieren la dotación y participación de recursos materiales, técnicos y profesionales, capaces de ofrecer apoyo y soluciones adaptadas al perfil especial de dichas necesidades."
+    },
+    "correct": "a",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2026"
+  },
+  {
+    "id": "ts-2026-36",
+    "kind": "especifico",
+    "theme": "TS 2026",
+    "number": 36,
+    "text": "Según la Ley 3/2019, de 6 de marzo, reguladora de los Puntos de Encuentro Familiar en la Comunidad de Madrid, se accede a los mismos:",
+    "options": {
+      "a": "Directamente, por voluntad propia de las familias interesadas.",
+      "b": "Por derivación del Trabajador Social de zona.",
+      "c": "Por resolución judicial o administrativa.",
+      "d": "Por derivación del Trabajador Social del CAI."
+    },
+    "correct": "c",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2026"
+  },
+  {
+    "id": "ts-2026-37",
+    "kind": "especifico",
+    "theme": "TS 2026",
+    "number": 37,
+    "text": "Según Robert Castel, los tres “espacios sociales” que estructuran la sociedad moderna son:",
+    "options": {
+      "a": "Zona de la riqueza, zona del trabajo y zona de la educación.",
+      "b": "Zona de integración, zona de vulnerabilidad y zona de exclusión.",
+      "c": "Zona urbana, zona rural y zona digital.",
+      "d": "Zona de protección social, zona de mercado y zona de ocio."
+    },
+    "correct": "b",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2026"
+  },
+  {
+    "id": "ts-2026-38",
+    "kind": "especifico",
+    "theme": "TS 2026",
+    "number": 38,
+    "text": "No se considerará voluntariado aquella colaboración que:",
+    "options": {
+      "a": "Requiera formación previa",
+      "b": "Se realice de forma organizada",
+      "c": "Derive de una obligación personal o familiar",
+      "d": "Tenga un componente social o comunitario"
+    },
+    "correct": "c",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2026"
+  },
+  {
+    "id": "ts-2026-39",
+    "kind": "especifico",
+    "theme": "TS 2026",
+    "number": 39,
+    "text": "Según el Plan General de Cooperación al Desarrollo de la Comunidad de Madrid 2025- 2028, ¿cuál de los siguientes países no ha sido considerado prioritario por las ONGD?",
+    "options": {
+      "a": "Perú",
+      "b": "Bolivia",
+      "c": "Burkina Faso",
+      "d": "Guatemala"
+    },
+    "correct": "c",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2026"
+  },
+  {
+    "id": "ts-2026-40",
+    "kind": "especifico",
+    "theme": "TS 2026",
+    "number": 40,
+    "text": "Señalar cuál de los siguientes NO es un principio de la Ley 39/2006, de 14 de diciembre, de Promoción de la Autonomía Personal y Atención a las personas en situación de dependencia",
+    "options": {
+      "a": "La participación de la iniciativa privada en los servicios y prestaciones de promoción de la autonomía personal y atención a la situación de dependencia.",
+      "b": "La inclusión de la perspectiva de género, priorizando la atención de víctimas de violencia de género.",
+      "c": "La cooperación interadministrativa.",
+      "d": "La participación del tercer sector en los servicios y prestaciones de promoción de la autonomía personal y atención a la situación de dependencia."
+    },
+    "correct": "b",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2026"
+  },
+  {
+    "id": "ts-2026-41",
+    "kind": "especifico",
+    "theme": "TS 2026",
+    "number": 41,
+    "text": "¿Qué procedimientos NO se utilizan para obtener la información en la aplicación del baremo de valoración de la situación de dependencia?:",
+    "options": {
+      "a": "Informes de salud de la persona a valorar.",
+      "b": "Informes de entorno de la persona a valorar.",
+      "c": "Cuestionario a familiares y profesionales implicados.",
+      "d": "La observación y comprobación directa."
+    },
+    "correct": "c",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2026"
+  },
+  {
+    "id": "ts-2026-42",
+    "kind": "especifico",
+    "theme": "TS 2026",
+    "number": 42,
+    "text": "Marcar la respuesta incorrecta. ¿Cuál de las siguientes prestaciones ofrece el Sistema para la autonomía y la atención a la dependencia?",
+    "options": {
+      "a": "Prestación económica para cuidados en el entorno familiar",
+      "b": "Prestación económica por necesidad de tercera persona",
+      "c": "Prestación económica vinculada al servicio",
+      "d": "Prestación económica de asistencia personal"
+    },
+    "correct": "b",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2026"
+  },
+  {
+    "id": "ts-2026-43",
+    "kind": "especifico",
+    "theme": "TS 2026",
+    "number": 43,
+    "text": "¿Cuál de las siguientes afirmaciones coincide con el concepto de “fragilidad” en las personas mayores, según el I Plan Regional de Atención Integral a la Fragilidad y Promoción de la Longevidad Saludable en Personas Mayores de la Comunidad de Madrid?",
+    "options": {
+      "a": "Un periodo previo a la discapacidad y la dependencia, en el que existe un alto riesgo de experimentar una limitación funcional.",
+      "b": "Una condición irreversible que implica dependencia total en las actividades básicas de la vida diaria.",
+      "c": "Una etapa natural del envejecimiento que no requiere intervención ni seguimiento clínico.",
+      "d": "Es un estado estático, caracterizado por un deterioro cognitivo y funcional."
+    },
+    "correct": "a",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2026"
+  },
+  {
+    "id": "ts-2026-44",
+    "kind": "especifico",
+    "theme": "TS 2026",
+    "number": 44,
+    "text": "Cuál de las siguientes NO es una situación recogida para poder solicitar Residencia Temporal de la Comunidad de Madrid:",
+    "options": {
+      "a": "Enfermedad, accidente o intervención quirúrgica de la persona que atiende a la persona mayor.",
+      "b": "Descanso de la persona mayor.",
+      "c": "Atención a la persona mayor durante su convalecencia, cuando no precise atención hospitalaria.",
+      "d": "Descanso y apoyo de familiares y cuidadores."
+    },
+    "correct": "b",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2026"
+  },
+  {
+    "id": "ts-2026-45",
+    "kind": "especifico",
+    "theme": "TS 2026",
+    "number": 45,
+    "text": "¿Cuál de los siguientes NO es un recurso específico de la red de atención social a personas con enfermedad mental grave de la Consejería de Familia, Juventud y Asuntos Sociales de la Comunidad de Madrid?",
+    "options": {
+      "a": "Centros de Rehabilitación Psicosocial",
+      "b": "Centros de Rehabilitación Laboral",
+      "c": "Plazas supervisadas en pensiones",
+      "d": "Equipos de calle de Apoyo Social y Atención Sanitaria"
+    },
+    "correct": "d",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2026"
+  },
+  {
+    "id": "ts-2026-46",
+    "kind": "especifico",
+    "theme": "TS 2026",
+    "number": 46,
+    "text": "La Comunidad de Madrid dispone de una red pública de atención social a personas con enfermedad mental grave y duradera. Esta red ofrece atención social gratuita a:",
+    "options": {
+      "a": "Personas adultas de entre 18 y 65 años con discapacidades psicosociales y dificultades de integración derivadas de trastornos mentales severos.",
+      "b": "Personas de entre 16 y 65 años con discapacidades psicosociales y dificultades de integración derivadas de trastornos mentales severos.",
+      "c": "Personas con una discapacidad psicosocial y física de entre 18 y 65 años con dificultades derivadas de trastornos mentales severos.",
+      "d": "Personas a partir de 16 años con discapacidades psicosociales y dificultades de integración derivadas de trastornos mentales severos y que hayan sido valoradas con una discapacidad superior o igual al 33%."
+    },
+    "correct": "a",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2026"
+  },
+  {
+    "id": "ts-2026-47",
+    "kind": "especifico",
+    "theme": "TS 2026",
+    "number": 47,
+    "text": "El principio en virtud del cual las personas con discapacidad deben poder llevar una vida en igualdad de condiciones, accediendo a los mismos lugares, ámbitos, bienes y servicios que están a disposición de cualquier otra persona, según el Real Decreto Legislativo 1/2013, de 29 de noviembre, por el que se aprueba el Texto Refundido de la Ley General de derechos de las personas con discapacidad y de su inclusión social, es:",
+    "options": {
+      "a": "Normalización",
+      "b": "Inclusión social",
+      "c": "Integración",
+      "d": "Accesibilidad universal"
+    },
+    "correct": "a",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2026"
+  },
+  {
+    "id": "ts-2026-48",
+    "kind": "especifico",
+    "theme": "TS 2026",
+    "number": 48,
+    "text": "¿Cuál es el plazo máximo en el que la administración competente deberá dictar resolución expresa, a la vista del dictamen propuesta, sobre el reconocimiento de grado de discapacidad, así como sobre la puntuación obtenida en los baremos para determinar la necesidad del concurso de otra persona o dificultades de movilidad, si procede?",
+    "options": {
+      "a": "En el plazo máximo de tres meses a contar desde la fecha de presentación de la solicitud.",
+      "b": "En el plazo máximo de seis meses a contar desde la fecha de presentación de la solicitud.",
+      "c": "En el plazo máximo de seis meses a contar desde la fecha de elaboración del informe elaborado por el equipo multiprofesional de calificación y reconocimiento del grado de discapacidad correspondiente.",
+      "d": "En el plazo máximo de doce meses a contar desde la fecha de presentación de la solicitud."
+    },
+    "correct": "b",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2026"
+  },
+  {
+    "id": "ts-2026-49",
+    "kind": "especifico",
+    "theme": "TS 2026",
+    "number": 49,
+    "text": "¿Cuál es uno de los objetivos prioritarios de la AMAPAD?",
+    "options": {
+      "a": "Reemplazar la voluntad de la persona",
+      "b": "Promover autonomía y asistencia en el ejercicio de capacidad jurídica",
+      "c": "Gestionar únicamente recursos materiales",
+      "d": "Asesorar a Jueces"
+    },
+    "correct": "b",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2026"
+  },
+  {
+    "id": "ts-2026-50",
+    "kind": "especifico",
+    "theme": "TS 2026",
+    "number": 50,
+    "text": "Las penas privativas de libertad y las medidas de seguridad estarán orientadas hacia:",
+    "options": {
+      "a": "La rehabilitación y reinserción social y no podrán consistir en trabajos forzados.",
+      "b": "La reeducación y reinserción social y no podrán consistir en trabajos forzados.",
+      "c": "La reeducación y promoción social y no podrán consistir en trabajos forzados.",
+      "d": "La reeducación y rehabilitación social y no podrán consistir en trabajos forzados."
+    },
+    "correct": "b",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2026"
+  },
+  {
+    "id": "ts-2026-51",
+    "kind": "especifico",
+    "theme": "TS 2026",
+    "number": 51,
+    "text": "Los Centros de Participación e Integración de la Comunidad de Madrid realizan las siguientes actividades:",
+    "options": {
+      "a": "Formación y orientación laboral; sesiones informativas sobre autoempleo y emprendimiento; enseñanza de español",
+      "b": "Oferta del curso “Conoce tus Leyes”",
+      "c": "Asesoramiento jurídico, atención psicológica y social",
+      "d": "Todas son correctas"
+    },
+    "correct": "d",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2026"
+  },
+  {
+    "id": "ts-2026-52",
+    "kind": "especifico",
+    "theme": "TS 2026",
+    "number": 52,
+    "text": "El Real Decreto 1155/2024, de 19 de noviembre, por el que se aprueba el Reglamento de la Ley Orgánica 4/2000, de 11 de enero, sobre derechos y libertades de los extranjeros en España y su integración social, crea un nuevo tipo de arraigo para aquellas personas que hubieran sido titulares de una autorización de residencia y que por distintas razones no han podido renovar su autorización de residencia. Se trata del:",
+    "options": {
+      "a": "Arraigo de renovación",
+      "b": "Arraigo de segunda oportunidad",
+      "c": "Arraigo extraordinario",
+      "d": "Arraigo secundario"
+    },
+    "correct": "b",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2026"
+  },
+  {
+    "id": "ts-2026-53",
+    "kind": "especifico",
+    "theme": "TS 2026",
+    "number": 53,
+    "text": "El concepto de “itinerario de inclusión” referido a personas sin hogar en los recursos autonómicos implica",
+    "options": {
+      "a": "Acceso automático a vivienda permanente",
+      "b": "Secuencia flexible de apoyos adaptados a la persona",
+      "c": "Permanencia obligatoria en centros residenciales",
+      "d": "Intervención limitada al alojamiento nocturno"
+    },
+    "correct": "b",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2026"
+  },
+  {
+    "id": "ts-2026-54",
+    "kind": "especifico",
+    "theme": "TS 2026",
+    "number": 54,
+    "text": "De acuerdo con la normativa vigente en materia de protección contra la violencia de género en la Comunidad de Madrid, se reconoce a las víctimas de esta violencia un derecho de acceso prioritario a una vivienda con protección pública. Para el ejercicio de este derecho, se requerirá en el momento de la solicitud:",
+    "options": {
+      "a": "Haber obtenido la sentencia condenatoria firme.",
+      "b": "Disponer de una orden de protección vigente.",
+      "c": "Acreditar una situación de dependencia económica del agresor.",
+      "d": "Estar en posesión del título habilitante que acredita la condición de víctima de violencia de género."
+    },
+    "correct": "d",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2026"
+  },
+  {
+    "id": "ts-2026-55",
+    "kind": "especifico",
+    "theme": "TS 2026",
+    "number": 55,
+    "text": "¿Con qué recursos asistenciales específicos cuenta la Comunidad de Madrid para la atención a mujeres víctimas de trata con fines de explotación sexual?",
+    "options": {
+      "a": "Centros residenciales destinados a víctimas de trata con fines de explotación sexual o a mujeres que desean abandonar la prostitución.",
+      "b": "Centros de día para mujeres víctimas de trata.",
+      "c": "Centros ocupacionales y de formación para el empleo para mujeres víctimas de trata.",
+      "d": "Las respuestas a y b son correctas."
+    },
+    "correct": "d",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2026"
+  },
+  {
+    "id": "ts-2026-56",
+    "kind": "especifico",
+    "theme": "TS 2026",
+    "number": 56,
+    "text": "La Ley 4/2023, de 22 de marzo, de Derechos, Garantías y Protección Integral de la Infancia y la Adolescencia de la Comunidad de Madrid establece que cuando, durante el proceso de valoración o ejecución del proyecto de intervención social y educativo familiar, o tras la declaración administrativa de riesgo, advirtieran circunstancias sobrevenidas que hagan necesaria y urgente la separación inmediata del niño de su familia para salvaguardar su integridad o bienestar, en estos casos la entidad pública asumirá",
+    "options": {
+      "a": "La tutela",
+      "b": "La guarda del menor",
+      "c": "El acogimiento",
+      "d": "Las respuestas A y B son correctas"
+    },
+    "correct": "d",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2026"
+  },
+  {
+    "id": "ts-2026-57",
+    "kind": "especifico",
+    "theme": "TS 2026",
+    "number": 57,
+    "text": "Según la Ley Orgánica 8/2021, de protección integral hacia la infancia y la adolescencia frente a la violencia, se puede definir como violencia:",
+    "options": {
+      "a": "Toda acción que implique un maltrato físico, psicológico o emocional, los castigos físicos, humillantes o denigrantes, el descuido o trato negligente, las amenazas, injurias y calumnias, la explotación, excluyendo la violencia sexual, la pornografía infantil, la prostitución, el acoso escolar, el acoso sexual, el ciberacoso, la mutilación genital, el matrimonio forzado, el matrimonio infantil, el acceso no solicitado a pornografía, la extorsión sexual, la difusión pública de datos privados así como la presencia de cualquier comportamiento violento en su ámbito familiar.",
+      "b": "Acción, omisión o trato negligente, siempre que sea accidental, que prive al niño de sus derechos y/o interfieran su ordenado desarrollo físico y psíquico.",
+      "c": "Únicamente la violencia que se realiza de forma activa hacia los menores, incluyendo la violencia física, psicológica o emocional.",
+      "d": "Toda acción, omisión o trato negligente que priva a las personas menores de edad de sus derechos y bienestar, que amenaza o interfiere su ordenado desarrollo físico, psíquico o social, con independencia de su forma y medio de comisión, incluida la realizada a través de las tecnologías de la información y la comunicación, especialmente la violencia digital."
+    },
+    "correct": "d",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2026"
+  },
+  {
+    "id": "ts-2026-58",
+    "kind": "especifico",
+    "theme": "TS 2026",
+    "number": 58,
+    "text": "La Comunidad de Madrid y las entidades locales promoverán planes, programas y medidas de prevención primaria, secundaria y terciaria de la violencia contra la infancia sin perjuicio del resto de medidas preventivas previstas en esta Ley, todas ellas destinadas a prevenir situaciones de violencia, riesgo o desamparo. Entendiendo la prevención terciaria como:",
+    "options": {
+      "a": "La que se dirige a la población general para eliminar factores de riesgo y reducir la incidencia de nuevos casos.",
+      "b": "La que se dirige a las víctimas de violencia contra la infancia, con el fin de reducir la gravedad de los daños y secuelas producidos mediante el tratamiento y rehabilitación de la víctima y su entorno.",
+      "c": "La que va dirigida a grupos de alto riesgo de violencia contra la infancia.",
+      "d": "La que se dirige a prevenir acciones que puedan causar más daño que beneficio."
+    },
+    "correct": "b",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2026"
+  },
+  {
+    "id": "ts-2026-59",
+    "kind": "especifico",
+    "theme": "TS 2026",
+    "number": 59,
+    "text": "En la Comunidad de Madrid existe el acogimiento familiar especializado, entendiendo este como:",
+    "options": {
+      "a": "Un programa de acogimiento familiar, que requiere de una especial preparación de las familias acogedoras y en el que participan niños y niñas que actualmente crecen en centros residenciales de protección de la Comunidad de Madrid que no presentan problemas de conducta.",
+      "b": "Un programa de acogimiento familiar, que requiere de una especial preparación de las familias acogedoras y en el que participan niños y niñas que actualmente crecen en centros residenciales de protección de la Comunidad de Madrid que presentan discapacidad y han sido valorados al menos con un grado II de dependencia.",
+      "c": "Un programa de acogimiento familiar, que requiere de una especial preparación de las familias acogedoras y en el que participan niños y niñas de origen extranjero de primera o segunda generación.",
+      "d": "Un programa de acogimiento familiar, que requiere de una especial preparación de las familias acogedoras y en el que participan niños y niñas que actualmente crecen en centros residenciales de protección de la Comunidad de Madrid que presentan problemas de conducta, de salud mental, grupos de tres o más hermanos o discapacidad."
+    },
+    "correct": "d",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2026"
+  },
+  {
+    "id": "ts-2026-60",
+    "kind": "especifico",
+    "theme": "TS 2026",
+    "number": 60,
+    "text": "Según la Agencia de la Comunidad de Madrid para la Reeducación y Reinserción del Menor Infractor ¿Cuál es el programa específico que se aplica a menores con medidas por violencia filioparental?",
+    "options": {
+      "a": "Programa para la predicción y gestión del riesgo de incidencia (PREVI-A).",
+      "b": "Programa de maltrato familiar ascendente (MFA).",
+      "c": "Programas de maternidad y paternidad responsable (MARES Y PARES).",
+      "d": "Ninguna opción es correcta."
+    },
+    "correct": "b",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2026"
+  },
+  {
+    "id": "ts-2026-61",
+    "kind": "especifico",
+    "theme": "TS 2026",
+    "number": 61,
+    "text": "Una medida de internamiento en régimen abierto, según el Real Decreto 1774/2004, de 30 de julio, por el que se aprueba el Reglamento de la Ley Orgánica 5/2000, de 12 de enero, reguladora de la responsabilidad penal de los menores, supone que:",
+    "options": {
+      "a": "Los menores llevarán a cabo en los servicios normalizados del entorno todas las actividades de carácter escolar, formativo y laboral establecidas en el programa individualizado de ejecución de la medida.",
+      "b": "Los menores residirán en el centro, pero realizarán fuera de este alguna o algunas de las actividades formativas, educativas, laborales y de ocio, establecidas en el programa individualizado de ejecución de la medida. Este programa podrá establecer un régimen flexible que deje a la entidad pública un margen de decisión para su aplicación concreta, sin que sea posible en ningún caso pernoctar fuera del centro.",
+      "c": "Los menores sometidos a esta medida residirán en el centro y desarrollarán en el mismo las actividades formativas, educativas, laborales y de ocio, planificadas en el programa individualizado de ejecución de la medida.",
+      "d": "Los menores residirán en el centro, pero realizarán fuera de este alguna o algunas de las actividades formativas, educativas y de ocio, establecidas por el Juzgado competente en materia de menores."
+    },
+    "correct": "a",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2026"
+  },
+  {
+    "id": "ts-2026-62",
+    "kind": "especifico",
+    "theme": "TS 2026",
+    "number": 62,
+    "text": "¿Cuál de los siguientes aspectos NO está contemplado en el artículo 5 de la Ley 8/2002, de 27 de noviembre, de Juventud de la Comunidad de Madrid, que hace referencia a la Educación juvenil y formación para la participación?",
+    "options": {
+      "a": "Educación en valores, para la paz, la no discriminación, la responsabilidad, la solidaridad y el esfuerzo",
+      "b": "Educación para el desarrollo desde la perspectiva de género",
+      "c": "Educación para el tiempo libre y el respeto a la naturaleza",
+      "d": "Educación afectivo-sexual"
+    },
+    "correct": "b",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2026"
+  },
+  {
+    "id": "ts-2026-63",
+    "kind": "especifico",
+    "theme": "TS 2026",
+    "number": 63,
+    "text": "La finalización de la intervención del Servicio de Emergencia Social se produce cuando",
+    "options": {
+      "a": "Se resuelve completamente la situación social.",
+      "b": "Se concede una prestación económica.",
+      "c": "Se reduce el riesgo inmediato y se articula la derivación adecuada.",
+      "d": "Se abre expediente en atención primaria."
+    },
+    "correct": "c",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2026"
+  },
+  {
+    "id": "ts-2026-64",
+    "kind": "especifico",
+    "theme": "TS 2026",
+    "number": 64,
+    "text": "Se trata de la vivencia interna e individual del género tal y como cada persona la siente y autodetermina, sin que deba ser definida por terceros, pudiendo corresponder o no con el sexo asignado al momento del nacimiento, y pudiendo involucrar la modificación de la apariencia o la función corporal a través de medios farmacológicos, quirúrgicos o de otra índole, siempre que ello sea libremente escogido, es la definición de:",
+    "options": {
+      "a": "Transición.",
+      "b": "Disforia de género.",
+      "c": "Identidad sexual y/o de género.",
+      "d": "Terapia de aversión o de conversión de orientación sexual e identidad de género."
+    },
+    "correct": "c",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2026"
+  },
+  {
+    "id": "ts-2026-65",
+    "kind": "especifico",
+    "theme": "TS 2026",
+    "number": 65,
+    "text": "¿Cómo se llama el plan de vivienda de la Comunidad de Madrid que conecta un conjunto de viviendas disponibles con demandantes de vivienda en alquiler?",
+    "options": {
+      "a": "Plan Vivienda",
+      "b": "Plan Alquila",
+      "c": "Plan Hogar",
+      "d": "Plan Director de Vivienda"
+    },
+    "correct": "b",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2026"
+  },
+  {
+    "id": "ts-2026-66",
+    "kind": "especifico",
+    "theme": "TS 2026",
+    "number": 66,
+    "text": "Según la Ley 16/2003, de 28 de mayo, de cohesión y calidad del Sistema Nacional de Salud, los ciudadanos tendrán los siguientes derechos en el conjunto del Sistema Nacional de Salud:",
+    "options": {
+      "a": "A disponer de una segunda opinión facultativa sobre su proceso en los términos previstos en esta ley.",
+      "b": "A recibir asistencia sanitaria en su comunidad autónoma de residencia en un tiempo máximo, en los términos previstos en esta ley.",
+      "c": "A recibir, por parte del servicio de salud de la comunidad autónoma en la que se encuentre desplazado, la asistencia sanitaria del catálogo de prestaciones del Sistema Nacional de Salud que pudiera requerir, en las mismas condiciones e idénticas garantías que los ciudadanos residentes en esa comunidad autónoma.",
+      "d": "Todas las opciones son correctas."
+    },
+    "correct": "d",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2026"
+  },
+  {
+    "id": "ts-2026-67",
+    "kind": "especifico",
+    "theme": "TS 2026",
+    "number": 67,
+    "text": "El sistema sanitario público de la Comunidad de Madrid se organiza en:",
+    "options": {
+      "a": "Una zona básica sanitaria.",
+      "b": "Un área sanitaria conformada por 7 zonas.",
+      "c": "Un área sanitaria única.",
+      "d": "Once áreas sanitarias."
+    },
+    "correct": "c",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2026"
+  },
+  {
+    "id": "ts-2026-68",
+    "kind": "especifico",
+    "theme": "TS 2026",
+    "number": 68,
+    "text": "Según la Ley 12/2001, de 21 de diciembre, de Ordenación Sanitaria de la Comunidad de Madrid, para contribuir a la adecuada organización y ordenación de las actuaciones que competen a la Administración sanitaria de la Comunidad de Madrid se crea:",
+    "options": {
+      "a": "El Consejo de Administración del Servicio Madrileño de Salud.",
+      "b": "El organismo autónomo Madrid Salud.",
+      "c": "El Instituto Madrileño de la Salud.",
+      "d": "El Consejo de Dirección del Servicio Madrileño de Salud."
+    },
+    "correct": "c",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2026"
+  },
+  {
+    "id": "ts-2026-69",
+    "kind": "especifico",
+    "theme": "TS 2026",
+    "number": 69,
+    "text": "Las Unidades de Atención Específica de Trabajo Social en Atención Primaria de Salud tienen como funciones:",
+    "options": {
+      "a": "Detección y coordinación de situaciones de riesgo vital con afectación en salud.",
+      "b": "Actividades de educación para la salud en centros educativos, actividades grupales, así como actividades comunitarias para prevención y promoción de la salud.",
+      "c": "Grupos de apoyo a la crianza y a la lactancia para madres en situación de riesgo social.",
+      "d": "Seguimiento y control de programas crónicos de salud."
+    },
+    "correct": "b",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2026"
+  },
+  {
+    "id": "ts-2026-70",
+    "kind": "especifico",
+    "theme": "TS 2026",
+    "number": 70,
+    "text": "¿A qué grupos de población se dirige el Plan de Prevención y Control de las ITS (Infecciones de Transmisión Sexual) y el VIH en la Comunidad de Madrid?",
+    "options": {
+      "a": "Población general, con especial atención a personas jóvenes.",
+      "b": "Personas migrantes.",
+      "c": "Personas que consumen y que se inyectan drogas.",
+      "d": "Todas las respuestas son correctas."
+    },
+    "correct": "d",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2026"
+  },
+  {
+    "id": "ts-2026-71",
+    "kind": "especifico",
+    "theme": "TS 2026",
+    "number": 71,
+    "text": "El conjunto de medidas (farmacológicas, psicológicas y ambientales) empleadas para conseguir que un paciente interrumpa su consumo habitual de bebidas alcohólicas de forma segura, con las mínimas molestias posibles y se eviten las complicaciones asociadas al síndrome de abstinencia del alcohol, es:",
+    "options": {
+      "a": "Deshabituación del alcohol.",
+      "b": "Desintoxicación del alcohol.",
+      "c": "Programa de reducción del consumo.",
+      "d": "Delirium tremens."
+    },
+    "correct": "b",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2026"
+  },
+  {
+    "id": "ts-2026-72",
+    "kind": "especifico",
+    "theme": "TS 2026",
+    "number": 72,
+    "text": "“El trabajo social es una profesión basada en la práctica y una disciplina académica que promueve el cambio y el desarrollo social, la cohesión social, y el fortalecimiento y la liberación de las personas. Los principios de la justicia social, los derechos humanos, la responsabilidad colectiva y el respeto a la diversidad son fundamentales para el trabajo social. Respaldada por las teorías del trabajo social, las ciencias sociales, las humanidades y los conocimientos indígenas, el trabajo social involucra a las personas y las estructuras para hacer frente a desafíos de la vida y aumentar el bienestar”. Esta definición corresponde a:",
+    "options": {
+      "a": "La definición global de Trabajo Social, según Natalio Kisnerman.",
+      "b": "La definición global de Trabajo Social, formulada por que Ezequiel Ander-Egg.",
+      "c": "La definición global de Trabajo Social, de Mary Richmond en su libro Caso Social Individual.",
+      "d": "La definición global de Trabajo social, publicada por la Federación Internacional de Trabajadores Sociales, en julio 2014."
+    },
+    "correct": "d",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2026"
+  },
+  {
+    "id": "ts-2026-73",
+    "kind": "especifico",
+    "theme": "TS 2026",
+    "number": 73,
+    "text": "Entre las principales funciones que tienen asignadas los trabajadores sociales que desempeñan su función dentro de un Equipo de Orientación Educativa y Psicopedagógica (Profesores de Servicios a la Comunidad) están:",
+    "options": {
+      "a": "La coordinación con los Servicios Sociales, promoviendo actuaciones a favor de la infancia y la adolescencia, impulsando actuaciones en relación con los menores que se encuentran en situación de riesgo social y favoreciendo la puesta en marcha de programas comunitarios que facilitan la relación del centro con su entorno y la inclusión social del alumnado.",
+      "b": "La realización del dictamen de escolarización de los alumnos con necesidad de apoyo educativo, en colaboración con el profesional de la especialidad de orientación educativa.",
+      "c": "En los EOEP no hay trabajadores sociales.",
+      "d": "La elaboración de los informes sociales en el que se expondrán las razones que justifican la consideración de solicitar una plaza por urgencia social de los menores que se incorporan al sistema educativo."
+    },
+    "correct": "a",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2026"
+  },
+  {
+    "id": "ts-2026-74",
+    "kind": "especifico",
+    "theme": "TS 2026",
+    "number": 74,
+    "text": "Cuando nos referimos a un método de investigación psicosocial que se basa en la participación activa de los miembros de una comunidad en la identificación de problemas, el análisis de sus causas y la implementación de soluciones colectivas, o dicho de otra manera, en la creación de conocimiento sobre sus propias realidades, nos estamos refiriendo a:",
+    "options": {
+      "a": "Investigación Acción Participativa",
+      "b": "Investigación experimental",
+      "c": "Investigación correlacional",
+      "d": "Investigación cualitativa"
+    },
+    "correct": "a",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2026"
+  },
+  {
+    "id": "ts-2026-75",
+    "kind": "especifico",
+    "theme": "TS 2026",
+    "number": 75,
+    "text": "Según los autores G. García y J. M. Ramírez, al nivel estratégico de la planificación corresponde el enunciado de:",
+    "options": {
+      "a": "Metas",
+      "b": "Objetivos generales",
+      "c": "Objetivos específicos",
+      "d": "Objetivos operativos"
+    },
+    "correct": "b",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2026"
+  },
+  {
+    "id": "ts-2026-76",
+    "kind": "especifico",
+    "theme": "TS 2026",
+    "number": 76,
+    "text": "Según el Código Deontológico de Trabajo Social los instrumentos específicos del trabajo social son:",
+    "options": {
+      "a": "Historia social, Entrevista Social, Informe Social, Escalas de valoración social y Proyecto de intervención social.",
+      "b": "Historia social, Ficha Social, Diagnóstico Social, Escalas de valoración social y Proyecto de intervención social.",
+      "c": "Historia social, Ficha Social, Informe Social, Escalas de valoración social y Proyecto de intervención social.",
+      "d": "Historia social, Ficha Social, Informe Social, Cuestionarios de valoración social y Proyecto de intervención social."
+    },
+    "correct": "c",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2026"
+  },
+  {
+    "id": "ts-2026-77",
+    "kind": "especifico",
+    "theme": "TS 2026",
+    "number": 77,
+    "text": "¿Cuál de los siguientes requisitos debe cumplir un indicador para ser considerado adecuado en la evaluación de un plan?",
+    "options": {
+      "a": "Que proporcione información útil que pueda traducirse en acciones concretas.",
+      "b": "Que dependa de datos cuantitativos para garantizar su objetividad.",
+      "c": "Que tenga cierto grado de complejidad para asegurar su exclusividad.",
+      "d": "Todas las anteriores son correctas."
+    },
+    "correct": "a",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2026"
+  },
+  {
+    "id": "ts-2026-78",
+    "kind": "especifico",
+    "theme": "TS 2026",
+    "number": 78,
+    "text": "La Comunidad de Madrid cuenta con un Centro Ambulatorio para la Prevención y Tratamiento de Adicciones, específico para la atención temprana de adolescentes y jóvenes con trastornos adictivos. Se trata de:",
+    "options": {
+      "a": "La Unidad de Conductas Adictivas",
+      "b": "El Centro Los Mesejo",
+      "c": "El Centro de Salud Mental Juvenil",
+      "d": "El Centro de Prevención de Adicciones"
+    },
+    "correct": "b",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2026"
+  },
+  {
+    "id": "ts-2026-79",
+    "kind": "especifico",
+    "theme": "TS 2026",
+    "number": 79,
+    "text": "Según Marchioni, existen cuatro elementos estructurales de la comunidad en constante interrelación, en los cuales basa su propuesta metodológica para la intervención comunitaria, que son:",
+    "options": {
+      "a": "Individuo, familia, grupo y comunidad.",
+      "b": "Territorio, población, demanda y recursos.",
+      "c": "Territorio, población, necesidades y contexto social.",
+      "d": "Administración, población, territorio y contexto social."
+    },
+    "correct": "b",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2026"
+  },
+  {
+    "id": "ts-2026-80",
+    "kind": "especifico",
+    "theme": "TS 2026",
+    "number": 80,
+    "text": "La Historia Social Única es el documento que reúne la información sobre:",
+    "options": {
+      "a": "La atención social que recibe cada persona.",
+      "b": "Una plataforma digital que permite a los ciudadanos disponer de la información más completa sobre los servicios sociales públicos y, a los profesionales, disponer de las herramientas necesarias para prestar la mejor atención.",
+      "c": "Investigación sociodemográfica de las personas empadronadas en la Comunidad de Madrid atendida por los centros de servicios sociales.",
+      "d": "Las respuestas A y B son correctas."
+    },
+    "correct": "d",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2026"
+  },
+  {
+    "id": "ts-2026-81",
+    "kind": "especifico",
+    "theme": "TS 2026",
+    "number": 81,
+    "text": "¿Qué compromiso de los siguientes NO tiene recogido en su Carta de Servicios la Dirección General de Servicios Sociales e Integración de la Comunidad de Madrid en relación a las personas en situación o riesgo de exclusión social?",
+    "options": {
+      "a": "Atender llamadas de alerta al servicio de emergencia social en menos de 10 minutos.",
+      "b": "Enviar los informes de integración en un plazo de 15 días, como máximo.",
+      "c": "Responder a las peticiones con documentación completa de nueva plaza de comedor social en un plazo de 10 días hábiles, como máximo.",
+      "d": "Asignar plazas en comedores sociales en casos de urgencia y emergencia social en menos de 48 horas."
+    },
+    "correct": "b",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2026"
+  },
+  {
+    "id": "ts-2026-82",
+    "kind": "especifico",
+    "theme": "TS 2026",
+    "number": 82,
+    "text": "Los Centros de Día para personas mayores de la Comunidad de Madrid:",
+    "options": {
+      "a": "Están concebidos como equipamiento especializado de carácter socio rehabilitador y en régimen interno.",
+      "b": "Pueden ser usuarios/as de este servicio las personas mayores de 55 años afectadas de una invalidez física o psíquica que les impida o limite gravemente para valerse por sí mismas.",
+      "c": "Constituyen un recurso adecuado para apoyar a las familias en el cuidado del mayor en situación de dependencia.",
+      "d": "Constituyen un recurso social fundamental para la atención de aquellas personas que, por circunstancias personales o familiares, no pueden permanecer, temporal o indefinidamente, en su domicilio."
+    },
+    "correct": "c",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2026"
+  },
+  {
+    "id": "ts-2026-83",
+    "kind": "especifico",
+    "theme": "TS 2026",
+    "number": 83,
+    "text": "La principal distinción del Seguro Social respecto al sistema de Beneficencia radica en que el Seguro Social:",
+    "options": {
+      "a": "Se basa en el requisito de necesidad y el derecho a prestaciones económicas y en especie.",
+      "b": "Prioriza la atención domiciliaria y se financia mediante fondos patrimoniales mixtos.",
+      "c": "Se basa en el ahorro colectivo y otorga al trabajador un derecho subjetivo a recibir la prestación, sin que sea necesario el requisito de necesidad.",
+      "d": "Carece de carácter contributivo y es un sistema de gestión público."
+    },
+    "correct": "c",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2026"
+  },
+  {
+    "id": "ts-2026-84",
+    "kind": "especifico",
+    "theme": "TS 2026",
+    "number": 84,
+    "text": "Según Cristina de Robertis, las fases de la metodología de intervención, son:",
+    "options": {
+      "a": "Solicitud o problema social, análisis de situación, evaluación preliminar y operativa, elaboración del proyecto social y contrato, puesta en práctica de las intervenciones, evaluación de los resultados y finalización.",
+      "b": "Recogida de la demanda, proyecto social, ejecución y finalización.",
+      "c": "Demanda, diagnóstico, plan de intervención y ejecución.",
+      "d": "Demanda, fase de escucha activa, elaboración y planificación de la intervención y ejecución."
+    },
+    "correct": "a",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2026"
+  },
+  {
+    "id": "ts-2026-85",
+    "kind": "especifico",
+    "theme": "TS 2026",
+    "number": 85,
+    "text": "El Servicio Madrileño de Salud, es:",
+    "options": {
+      "a": "Un Ente de derecho público, dotado de personalidad jurídica propia y plena capacidad de obrar para el cumplimiento de sus fines, adscrito a la Consejería de Sanidad de la Comunidad de Madrid.",
+      "b": "Un Ente de derecho público, sin personalidad jurídica propia, aunque con plena capacidad de obrar para el cumplimiento de sus fines, adscrito a la Consejería de Sanidad de la Comunidad de Madrid.",
+      "c": "Un Ente de derecho mixto, dotado de personalidad jurídica propia y plena capacidad de obrar, adscrito a la Consejería de Sanidad de la Comunidad de Madrid.",
+      "d": "Un Ente de derecho privado, dotado de personalidad jurídica propia y plena capacidad de obrar para el cumplimiento de sus fines, adscrito a la Consejería de Sanidad de la Comunidad de Madrid."
+    },
+    "correct": "a",
+    "issue": false,
+    "source": "TEST TRABAJO SOCIAL.pdf",
+    "source_exam": "TS 2026"
+  }
+]
