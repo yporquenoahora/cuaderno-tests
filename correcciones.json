@@ -109,5 +109,10 @@
       "c": "Aulas de enlace.",
       "d": "Ninguna de las anteriores es correcta."
     }
+  },
+  "general-4-6": {
+    "options": {
+      "c": "Propuesta al menos por un 15 por 100 de los Diputados y habrá de incluir un candidato a la Presidencia de la Comunidad de Madrid, no pudiendo ser votada hasta que concurran cinco días desde su presentación."
+    }
   }
 }

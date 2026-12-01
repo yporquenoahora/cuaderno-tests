@@ -1,11 +1,11 @@
-'use strict';
+"use strict";
 
 const view = document.querySelector('#view');
 const bank = window.QUESTION_BANK;
 const byId = new Map(bank.map(q => [q.id, q]));
 const storageKey = 'inspeccion-social-cuaderno-v1';
-const labels = {general: 'General', especifico: 'Específico'};
-let state = {progress: {}, session: null};
+const labels = { general: 'General', especifico: 'Específico', trabajo_social: 'Trabajo Social' };
+let state = { progress: {}, session: null };
 let storageFailed = false;
 let block = 'general';
 
@@ -49,7 +49,7 @@ function focusHeading() {
   const heading = view.querySelector('h1');
   if (heading) {
     heading.tabIndex = -1;
-    heading.focus({preventScroll: true});
+    heading.focus({ preventScroll: true });
   }
   window.scrollTo(0, 0);
 }
@@ -65,7 +65,7 @@ function tally(questions) {
     if (record?.wrong) total.wrong++;
     if (record?.marked) total.marked++;
     return total;
-  }, {seen: 0, wrong: 0, marked: 0});
+  }, { seen: 0, wrong: 0, marked: 0 });
 }
 
 function dashboard() {
@@ -85,7 +85,12 @@ function dashboard() {
   const topics = el('section', '', 'card');
   const tabs = el('div', '', 'tabs');
   for (const [key, label] of Object.entries(labels)) {
-    const tab = button(label, () => { block = key; dashboard(); view.querySelector('.tab.active').focus(); }, 'tab' + (key === block ? ' active' : ''));
+    const tab = button(label, () => {
+      block = key;
+      dashboard();
+      const active = view.querySelector('.tab.active');
+      if (active) active.focus();
+    }, 'tab' + (key === block ? ' active' : ''));
     tab.setAttribute('aria-pressed', String(key === block));
     tabs.append(tab);
   }
@@ -97,13 +102,14 @@ function dashboard() {
   const tiles = el('div', '', 'tiles');
   for (const theme of [...new Set(current.map(q => q.theme))]) {
     const questions = current.filter(q => q.theme === theme);
-    const {seen} = tally(questions);
+    const { seen } = tally(questions);
     const tile = button('', () => configure({ type: 'topics', questions }), 'tile');
     const bar = el('progress');
     bar.max = questions.length;
     bar.value = seen;
     bar.setAttribute('aria-label', 'Progreso del tema ' + theme);
-    tile.append(el('strong', 'Tema ' + theme), el('small', seen + ' / ' + questions.length + ' respondidas'), bar);
+    const themeLabel = typeof theme === 'string' && /TS\s*\d{4}/i.test(theme) ? theme : 'Tema ' + theme;
+    tile.append(el('strong', themeLabel), el('small', seen + ' / ' + questions.length + ' respondidas'), bar);
     tiles.append(tile);
   }
   topics.append(el('h2', 'Temario'), tabs, filters, tiles);
@@ -125,15 +131,15 @@ function dashboard() {
   if (state.session?.done) practice.append(button('Último resultado', () => { results(); focusHeading(); }));
   const review = el('section', '', 'card');
   const flagged = bank.filter(q => !scoreable(q));
-  review.append(el('h2', 'Plantilla de respuestas'), el('p', 'El CSV del bloque específico está pendiente de segunda revisión.', 'muted'));
-  if (flagged.length) review.append(button('Ver discrepancias · ' + flagged.length, () => { reviewView(flagged); focusHeading(); }));
+  review.append(el('h2', 'Preguntas con incidencia'), el('p', 'Estas preguntas están anuladas o tienen una discrepancia de plantilla y quedan fuera de la puntuación.', 'muted'));
+  if (flagged.length) review.append(button('Ver incidencias · ' + flagged.length, () => { reviewView(flagged); focusHeading(); }));
   side.append(practice, review);
   layout.append(topics, side);
   render(hero, layout);
 }
 
 const topicKey = q => q.kind + '-' + q.theme;
-const topicLabel = q => labels[q.kind] + ' · Tema ' + q.theme;
+const topicLabel = q => labels[q.kind] + ' · ' + (typeof q.theme === 'string' && /TS\s*\d{4}/i.test(q.theme) ? q.theme : 'Tema ' + q.theme);
 const format = new Intl.NumberFormat('es-ES', { maximumFractionDigits: 2 });
 
 function configure(initial = {}) {
@@ -157,10 +163,10 @@ function configure(initial = {}) {
     return [label, input];
   }
 
-  const types = [['topics', 'Por temas'], ['block', 'Mezclado de un bloque'], ['all', 'Mezclado general y específico']];
+  const types = [['topics', 'Por temas'], ['block', 'Mezclado de una categoría'], ['all', 'Mezclado general, específico y trabajo social']];
   if (initial.questions && type === 'review') types.push(['review', initial.title]);
   const [typeLabel, typeInput] = selectField('Tipo de test', types, type);
-  const [blockLabel, blockInput] = selectField('Bloque', Object.entries(labels), initial.block ?? block);
+  const [blockLabel, blockInput] = selectField('Categoría', Object.entries(labels), initial.block ?? block);
   const topics = el('fieldset', '', 'topic-picker');
   const quantityLabel = el('label', 'Número de preguntas');
   const quantity = el('input');
@@ -247,7 +253,7 @@ function configure(initial = {}) {
     if (!Number.isFinite(cost) || cost < 0) return;
     const title = type === 'review' ? initial.title
       : type === 'topics' ? (selectedTopics.size === 1 ? topicLabel(questions[0]) : 'Test por temas')
-      : type === 'all' ? 'Mixto general y específico' : labels[blockInput.value] + ' · mixto';
+      : type === 'all' ? 'Mixto general, específico y trabajo social' : labels[blockInput.value] + ' · mixto';
     start(questions, title, { mix: type === 'block' || type === 'all' || limit < questions.length || (type === 'topics' && selectedTopics.size > 1), limit, penalty: cost, penaltyChoice: penalty.value, customPenalty: custom.value });
   });
   panel.append(heading, form);
@@ -267,7 +273,7 @@ function start(questions, title, { mix = false, limit = questions.length, penalt
   }
   state.penaltyChoice = penaltyChoice;
   state.customPenalty = customPenalty;
-  state.session = {ids: ids.slice(0, limit), title, penalty, index: 0, answers: {}, done: false};
+  state.session = { ids: ids.slice(0, limit), title, penalty, index: 0, answers: {}, done: false };
   save();
   sessionView();
   focusHeading();
@@ -292,7 +298,8 @@ function sessionView(focusOption) {
   progress.value = Object.keys(session.answers).length;
   progress.setAttribute('aria-label', 'Preguntas respondidas');
   const card = el('article', '', 'card question');
-  card.append(el('p', 'Pregunta ' + (session.index + 1) + ' de ' + session.ids.length + ' · ' + labels[q.kind] + ' · Tema ' + q.theme + ' / ' + q.number, 'qmeta'), el('h2', q.text));
+  const themeLabel = typeof q.theme === 'string' && /TS\s*\d{4}/i.test(q.theme) ? q.theme : 'Tema ' + q.theme;
+  card.append(el('p', 'Pregunta ' + (session.index + 1) + ' de ' + session.ids.length + ' · ' + labels[q.kind] + ' · ' + themeLabel + ' / ' + q.number, 'qmeta'), el('h2', q.text));
 
   const answers = el('div', '', 'answers');
   for (const [key, text] of Object.entries(q.options)) {
@@ -381,7 +388,8 @@ function results() {
     const detail = el('details');
     const pick = session.answers[q.id];
     const status = pick === q.correct ? 'Correcta' : pick ? 'Incorrecta' : 'En blanco';
-    detail.append(el('summary', status + ' · Tema ' + q.theme + ' / ' + q.number + ' · ' + q.text));
+    const themeLabel = typeof q.theme === 'string' && /TS\s*\d{4}/i.test(q.theme) ? q.theme : 'Tema ' + q.theme;
+    detail.append(el('summary', status + ' · ' + labels[q.kind] + ' · ' + themeLabel + ' / ' + q.number + ' · ' + q.text));
     const options = el('ul', '', 'solution-options');
     for (const [key, value] of Object.entries(q.options)) {
       const isCorrect = key === q.correct;
@@ -396,6 +404,7 @@ function results() {
       }
       options.append(option);
     }
+    if (q.note) detail.append(el('p', q.note, 'muted'));
     detail.append(options);
     report.append(detail);
   }
@@ -440,14 +449,15 @@ function topicResults(questions, answers) {
 
 function reviewView(questions) {
   const panel = el('section', '', 'work card results');
-  panel.append(el('h1', 'Respuestas por verificar'), el('p', 'Estas preguntas quedan fuera de los tests hasta resolver la discrepancia.'), button('Volver al inicio', () => { dashboard(); focusHeading(); }));
+  panel.append(el('h1', 'Preguntas con incidencia'), el('p', 'Estas preguntas quedan fuera de los tests puntuables hasta resolver la incidencia o porque fueron anuladas.'), button('Volver al inicio', () => { dashboard(); focusHeading(); }));
   for (const q of questions) {
     const row = el('article', '', 'review-item');
-    row.append(el('h2', labels[q.kind] + ' · Tema ' + q.theme + ' / ' + q.number), el('p', q.text));
+    row.append(el('h2', labels[q.kind] + ' · ' + (typeof q.theme === 'string' && /TS\s*\d{4}/i.test(q.theme) ? q.theme : ('Tema ' + q.theme)) + ' / ' + q.number), el('p', q.text));
     const list = el('ul');
     for (const [key, value] of Object.entries(q.options)) list.append(el('li', key.toUpperCase() + ' · ' + value));
     row.append(list);
-    if (q.alternative) row.append(el('p', 'CSV: ' + q.correct.toUpperCase() + ' · Texto: ' + q.alternative.toUpperCase() + ' · Página de soluciones: ' + q.page));
+    if (q.note) row.append(el('p', q.note, 'muted'));
+    else if (q.alternative) row.append(el('p', 'CSV: ' + q.correct.toUpperCase() + ' · Texto: ' + q.alternative.toUpperCase() + ' · Página de soluciones: ' + q.page, 'muted'));
     panel.append(row);
   }
   render(panel);
